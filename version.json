@@ -1,5 +1,5 @@
 {
-  "Version": "20261202222356",
+  "Version": "20261209100213",
   "Files": [
     {
       "path": "BotData.zip",
@@ -9,7 +9,7 @@
     },
     {
       "path": "data.zip",
-      "hash": "55d91165f6fd79ea80eb2d22ddcb391e",
+      "hash": "585376a334cb011d2222a74fe70526f4",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/data.zip",
       "flat": false
     },
@@ -336,6 +336,11 @@
     "exeSize": 26545680,
     "desktopVersion": "1.9.39",
     "changelog": [
+      {
+        "version": "1.9.39.1",
+        "date": "2026/12/9",
+        "notes": "- \u904A\u6232\uFF1A\u66F4\u65B0 12 \u6708\u6D3B\u52D5\u514C\u63DB\u734E\u52F5"
+      },
       {
         "version": "1.9.39",
         "date": "2026/11/30",
