@@ -1,5 +1,5 @@
 {
-  "Version": "20261224153229",
+  "Version": "20261224171444",
   "Files": [
     {
       "path": "BotData.zip",
@@ -9,7 +9,7 @@
     },
     {
       "path": "data.zip",
-      "hash": "f88fe38b8bf21762aac899300f0d7fa1",
+      "hash": "b11e4da5bb599bdcd1cebad0839faab2",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/data.zip",
       "flat": false
     },
@@ -501,7 +501,7 @@
     },
     {
       "path": "SV_ItemIcons.zip",
-      "hash": "756f178ede71fac2130db671f738ff1d",
+      "hash": "fa150fc0c5f56a876abed8da965de2af",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_ItemIcons.zip",
       "flat": true
     },
