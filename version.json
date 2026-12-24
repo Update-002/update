@@ -1,5 +1,5 @@
 {
-  "Version": "20261209100213",
+  "Version": "20261224153229",
   "Files": [
     {
       "path": "BotData.zip",
@@ -9,49 +9,91 @@
     },
     {
       "path": "data.zip",
-      "hash": "585376a334cb011d2222a74fe70526f4",
+      "hash": "f88fe38b8bf21762aac899300f0d7fa1",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/data.zip",
       "flat": false
     },
     {
       "path": "DWBot.zip",
-      "hash": "1e0516a59c89caad01aa89d903a708e3",
+      "hash": "0136be6142a78362c3c833e7294f4a03",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/DWBot.zip",
       "flat": true
     },
     {
+      "path": "DWBOT_低内存占用测试版本.zip",
+      "hash": "bb5b4bf23eaf8af4d70413416d30d203",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/DWBOT_低内存占用测试版本.zip",
+      "flat": true
+    },
+    {
       "path": "DWLogin.zip",
-      "hash": "eab0e2d4f8d4d1968ce673d0c050d6e4",
+      "hash": "7bfdbc6d9a1928f641329bd918491f97",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/DWLogin.zip",
       "flat": true
     },
     {
-      "path": "DW\u591A\u5F00\u5668.zip",
-      "hash": "9a426ef436b095fce9a294d09ebf8275",
-      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/DW\u591A\u5F00\u5668.zip",
+      "path": "DW多开器.zip",
+      "hash": "a99cbb62ab1b9f2c23d8afe906f8af56",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/DW多开器.zip",
       "flat": true
     },
     {
-      "path": "DW\u767E\u79D1.zip",
-      "hash": "805e66a8b07ef1efb0ecb3abf515a7b8",
-      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/DW\u767E\u79D1.zip",
+      "path": "DW百科.zip",
+      "hash": "ffc7316a2699ed6c7cb0e9325a38e0fd",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/DW百科.zip",
       "flat": true
     },
     {
       "path": "jma.zip",
-      "hash": "39a9891e44fd230c2f1ef90803d0f4c2",
+      "hash": "0b74642234c2ae3ec834a0bedd2b9d6e",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/jma.zip",
       "flat": false
     },
     {
+      "path": "jma_headgear.zip",
+      "hash": "206e83c8556b55342615a24dd133a208",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/jma_headgear.zip",
+      "flat": false
+    },
+    {
+      "path": "jma_mounts.zip",
+      "hash": "7dfff31bc8bfd505b7f232fac7b0342b",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/jma_mounts.zip",
+      "flat": false
+    },
+    {
+      "path": "jma_shoes_f.zip",
+      "hash": "8901a448cdc804671e2d89c53390eed3",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/jma_shoes_f.zip",
+      "flat": false
+    },
+    {
+      "path": "jma_titles_f.zip",
+      "hash": "7652df0f9ae2ee2496a15aafa044bb67",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/jma_titles_f.zip",
+      "flat": false
+    },
+    {
+      "path": "jma_titles_m.zip",
+      "hash": "068c902592e55e0996816e4850470e87",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/jma_titles_m.zip",
+      "flat": false
+    },
+    {
+      "path": "jma_weapons.zip",
+      "hash": "a897b03ec99a8bee0c2806fd87dae6c2",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/jma_weapons.zip",
+      "flat": false
+    },
+    {
       "path": "menu.zip",
-      "hash": "f7241f05ae4b5db5b5490b3c86c44005",
+      "hash": "850fa90cb7a27dfa6b5ce36f3ec861c6",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/menu.zip",
       "flat": false
     },
     {
       "path": "pic.zip",
-      "hash": "655ef1adac1e09827e898ac14e46b4b1",
+      "hash": "875228270d28749dfdcc7af43f2f86af",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/pic.zip",
       "flat": false
     },
@@ -69,50 +111,68 @@
     },
     {
       "path": "SkillVisualDLL.zip",
-      "hash": "62b2ef6da10c9fd4dd2508799cfced74",
+      "hash": "5098f9384cbf1a077b876090c46c1d95",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SkillVisualDLL.zip",
       "flat": true
     },
     {
       "path": "SV_Achievements.zip",
-      "hash": "92115691abe6539c0d591578b5ed08bf",
+      "hash": "fa55568176e45813c8c62b4423564f0f",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Achievements.zip",
       "flat": true
     },
     {
       "path": "SV_Activities.zip",
-      "hash": "d3d041ccc8d3f9b455f0b6be73ce9f30",
+      "hash": "952419b697ea455f790a66f1a7ff3517",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Activities.zip",
       "flat": true
     },
     {
       "path": "SV_ActivityCenter.zip",
-      "hash": "de8c16a77b67015ba07accde08ba6ea5",
+      "hash": "963c931ccceb3bd1160377fb9f165f47",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_ActivityCenter.zip",
       "flat": true
     },
     {
+      "path": "SV_AppearanceCollection.zip",
+      "hash": "e444b63220630300d6bb1fe11eff091c",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_AppearanceCollection.zip",
+      "flat": true
+    },
+    {
       "path": "SV_AttrPanel.zip",
-      "hash": "a0d4a9e8b0b27c2e8232b0e2a5fe375a",
+      "hash": "9c7f0e9fc34cb5f179df0bfc53b487b5",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_AttrPanel.zip",
       "flat": true
     },
     {
+      "path": "SV_AutoBattle.zip",
+      "hash": "0a78f9945c36a9d01395868eeb724809",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_AutoBattle.zip",
+      "flat": true
+    },
+    {
       "path": "SV_BattleBanner.zip",
-      "hash": "47a5878ee90e25884f3ba87d9d1dd474",
+      "hash": "dc16c4cb78fe44a570c9b5a265aa557d",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_BattleBanner.zip",
       "flat": true
     },
     {
       "path": "SV_BattleTrial.zip",
-      "hash": "5a1a4695dc837b4cb895ac18c51e5b4a",
+      "hash": "1d1f906877afb32e4986b0c002aa2a48",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_BattleTrial.zip",
       "flat": true
     },
     {
       "path": "SV_BossBar.zip",
-      "hash": "c1b59f6b5b2762acd2e5d1f72cef8d69",
+      "hash": "2be5b79578a142183b102c1b329a9142",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_BossBar.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CampaignField.zip",
+      "hash": "ab266543cde925415d99987442e3e8e4",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CampaignField.zip",
       "flat": true
     },
     {
@@ -123,139 +183,499 @@
     },
     {
       "path": "SV_CampTrial.zip",
-      "hash": "825d259272ece653662481c37d8342a4",
+      "hash": "9cfd3af82da969cd17009d46ea1d99c2",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CampTrial.zip",
       "flat": true
     },
     {
+      "path": "SV_CampTrialCenter.zip",
+      "hash": "af1e9f0b4ab0384dae38f18d55eb2fc4",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CampTrialCenter.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CampTrialEffects.zip",
+      "hash": "3ebf1c5dc8068427f35e18294e5e4920",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CampTrialEffects.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CampTrialScene.zip",
+      "hash": "8b77e59f5e7623ebf071a9e0935a50a5",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CampTrialScene.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Characters.LuBu.zip",
+      "hash": "3ccee1d5b1e7b105e659fc344972450e",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Characters.LuBu.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Characters.zip",
+      "hash": "60d33f7a52ea03e4f00a4521cf265f80",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Characters.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX01.zip",
+      "hash": "fea039debe01a4ad5aa06943ac8dddc3",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX01.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX02.zip",
+      "hash": "e02b3601b2151983daae251e84035536",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX02.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX03.zip",
+      "hash": "03fb83b825f83f7e7615aaa8c0673700",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX03.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX04.zip",
+      "hash": "e6e9296993b1bdf5b282a78287060596",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX04.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX05.zip",
+      "hash": "987902537a6b9fb011c6a3a4f1b54a29",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX05.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX06.zip",
+      "hash": "0b3f7b09fb20fe4839eb461fbbbc8626",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX06.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX07.zip",
+      "hash": "dfc801ae7758446406a6325fb5dc0b8c",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX07.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX08.zip",
+      "hash": "4c4c5e623386c562a950766991d52359",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX08.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX09.zip",
+      "hash": "0511120f06a40bf189a8d869563eaaa1",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX09.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX10.zip",
+      "hash": "f1dd7ef7568f883437a9ea70295674ff",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX10.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX11.zip",
+      "hash": "5670a3aaccc1ebe60135c8549b3f49f2",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX11.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_CharactersFX12.zip",
+      "hash": "adc09e091c270ddd6f6953e453639958",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX12.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_ChildScenes.zip",
+      "hash": "b2080b684da306be74489f2063abb523",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_ChildScenes.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_ChildSkills.zip",
+      "hash": "caf4b3b939ac4fc218a5f821a3d55291",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_ChildSkills.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_ChildWarrior.zip",
+      "hash": "6c9c6cae73a01fbf005c0e4ff20b6eb8",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_ChildWarrior.zip",
+      "flat": true
+    },
+    {
       "path": "SV_CommonHelp.zip",
-      "hash": "e63bd54e920cfb10e72f6e24b8e85f30",
+      "hash": "3126ea5292dd5f5c42c400a9bd08364a",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CommonHelp.zip",
       "flat": true
     },
     {
       "path": "SV_CustomFeatures.zip",
-      "hash": "d910ec2547cff1f7d5aa3c4801943820",
+      "hash": "68e94289e599a8c248938c97c0addda4",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CustomFeatures.zip",
       "flat": true
     },
     {
       "path": "SV_Enchantment.zip",
-      "hash": "1729b9aedd7767c2b0b0d26b4c35ba77",
+      "hash": "db115b1111e73a39f8858840f28d11d8",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Enchantment.zip",
       "flat": true
     },
     {
       "path": "SV_EnchantmentItems.zip",
-      "hash": "790c23eecd356c08a414cf1724d1f9f3",
+      "hash": "36fb620b66a36d94dae01ebad7811303",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_EnchantmentItems.zip",
       "flat": true
     },
     {
       "path": "SV_Encyclopedia.zip",
-      "hash": "ce2d05dcd52b24896a2b0015e38239bb",
+      "hash": "c7752492f3285e3b33b9fdbab3380741",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Encyclopedia.zip",
       "flat": true
     },
     {
+      "path": "SV_ExchangeTabs.zip",
+      "hash": "7c12ffeac53fc74295698a6620b9d3e1",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_ExchangeTabs.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_ExWeaponHud.zip",
+      "hash": "a8f0a74f86182ba3e3b5090bd223cf57",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_ExWeaponHud.zip",
+      "flat": true
+    },
+    {
       "path": "SV_FourPet.zip",
-      "hash": "457037a33fe669f443f487336f4581a5",
+      "hash": "a7ddb1474ad525011c1958e0a7f12d1a",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_FourPet.zip",
       "flat": true
     },
     {
       "path": "SV_GeneralRental.zip",
-      "hash": "f7ad21417c00a3932849ca7fbbaac984",
+      "hash": "d7806d2d55968228bfb58c0568a6b31b",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_GeneralRental.zip",
       "flat": true
     },
     {
+      "path": "SV_GeneralSpecial.zip",
+      "hash": "0dd96593bf9619e29bde62d225d7d64c",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_GeneralSpecial.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground01.zip",
+      "hash": "a7db12a900f7a25e185bf41953385d3f",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground01.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground02.zip",
+      "hash": "aaf09af94db8c498f1b3c6a7f36f5f49",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground02.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground03.zip",
+      "hash": "8ae7f2eec6e50787b0157f1778c1ee31",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground03.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground04.zip",
+      "hash": "9a4dea608781c3417e789aac9f4e35c4",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground04.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground05.zip",
+      "hash": "682bd0e10793be4071536e669fa9f22d",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground05.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground06.zip",
+      "hash": "516b1fa287d1ce2daab22015754dbdf8",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground06.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground07.zip",
+      "hash": "145365f0e48981ee39998de1d7918245",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground07.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground08.zip",
+      "hash": "5c2a5692be0bdf3e79391a8990e2b0dc",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground08.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground09.zip",
+      "hash": "471ec64e93e5699cd33f1b2f884a2c4f",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground09.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground10.zip",
+      "hash": "44ac5a49a205115120c37bebf0851f50",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground10.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground11.zip",
+      "hash": "22b4c05f7400b84e7859501011a86c0b",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground11.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Ground12.zip",
+      "hash": "7f1c937e3ba474418e1e56cd21cd4eb4",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Ground12.zip",
+      "flat": true
+    },
+    {
       "path": "SV_GuildUi.zip",
-      "hash": "3191002f1742b0453ba508f7a78a33e3",
+      "hash": "b8e8c22388642b036852772e66c7ee60",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_GuildUi.zip",
       "flat": true
     },
     {
       "path": "SV_GuildUiSlots.zip",
-      "hash": "b72710279eba1bd66179e3ced92459e3",
+      "hash": "9a266383545f26c7c12ed25a05f05cef",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_GuildUiSlots.zip",
       "flat": true
     },
     {
       "path": "SV_Hell18Native.zip",
-      "hash": "5655edb9a594d8a5b26f661bd7ffb330",
+      "hash": "82b90d899f56aa6c7cb01a1ba8f60434",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Hell18Native.zip",
       "flat": true
     },
     {
+      "path": "SV_Hell18Panels.zip",
+      "hash": "8cbd503436a7a248fc046c8d2eee6fea",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Hell18Panels.zip",
+      "flat": true
+    },
+    {
       "path": "SV_Hell18Punish.zip",
-      "hash": "aaf5b4c962f9938ba530b70f835b780d",
+      "hash": "14d066e5db3eb83adaba2d8c4d2b28aa",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Hell18Punish.zip",
       "flat": true
     },
     {
+      "path": "SV_Hell18Scene.zip",
+      "hash": "a4885b2dc2bcf5878aaa5219472caf1a",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Hell18Scene.zip",
+      "flat": true
+    },
+    {
       "path": "SV_Hell18Static.zip",
-      "hash": "839bdb56e79908b4be5c0c13e2f62ff1",
+      "hash": "7264c1a5045a4e12f9242a02630db671",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Hell18Static.zip",
       "flat": true
     },
     {
       "path": "SV_Hell18UI.zip",
-      "hash": "8b3de4bec6beaab9d728183b526b404f",
+      "hash": "3ea9d5ed1ba06b6a024d6fb6062463e3",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Hell18UI.zip",
       "flat": true
     },
     {
       "path": "SV_Inscription.zip",
-      "hash": "cd6e24099497ca092305ffe8b1d88479",
+      "hash": "3f1b3ed7d609f6157b14407493c3dbc6",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Inscription.zip",
       "flat": true
     },
     {
       "path": "SV_InscriptionOpening.zip",
-      "hash": "ffee329fc9c4c7e2440fa29f2fcd7c05",
+      "hash": "d9337c3c86be2c14df69024af81ca713",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_InscriptionOpening.zip",
       "flat": true
     },
     {
+      "path": "SV_ItemIcons.zip",
+      "hash": "756f178ede71fac2130db671f738ff1d",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_ItemIcons.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_JadeInlay.zip",
+      "hash": "d2a7fc52b68bbec57f01828396d6293a",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_JadeInlay.zip",
+      "flat": true
+    },
+    {
       "path": "SV_JadePop.zip",
-      "hash": "de114fc37f9b4f6bae67999bb554ab7c",
+      "hash": "51bbff8e4473821250d05b8e1e088b32",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_JadePop.zip",
       "flat": true
     },
     {
+      "path": "SV_LuBuHeart.zip",
+      "hash": "54795b6e2a0d4befb60fb66f3aadf364",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_LuBuHeart.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_LuBuSkillIcons.zip",
+      "hash": "9b13990f3e3a2063df1bd94d9c1ca3c7",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_LuBuSkillIcons.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_MonarchAvatars.zip",
+      "hash": "1326b9c2e63ae7cf25767811e2652491",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_MonarchAvatars.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_MountTaming.zip",
+      "hash": "0b6412a180839fecd406d40a2d0d3b4d",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_MountTaming.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_MountTamingScene.zip",
+      "hash": "e54cad5a6b475dd61ecddcff42627c43",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_MountTamingScene.zip",
+      "flat": true
+    },
+    {
       "path": "SV_NativeUiCommon.zip",
-      "hash": "0c269b32d396ea53891b8449ca1e3856",
+      "hash": "96ca8cd2df19e24df7261f62effc6efe",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_NativeUiCommon.zip",
       "flat": true
     },
     {
       "path": "SV_NativeUiPages.zip",
-      "hash": "28d876d0474f86285dde56de347c288a",
+      "hash": "5cf5fad23a5b58b44bebd59aaad3d5d3",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_NativeUiPages.zip",
       "flat": true
     },
     {
       "path": "SV_OutfitSets.zip",
-      "hash": "9fa8c00766749d11e133f914b0cb0ec0",
+      "hash": "5f0a73b375413733f3bd9abb18b54f26",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_OutfitSets.zip",
       "flat": true
     },
     {
+      "path": "SV_PetForms.zip",
+      "hash": "5a7e82f8ea60b80bcdf74992fee812ce",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PetForms.zip",
+      "flat": true
+    },
+    {
       "path": "SV_PetSoul.zip",
-      "hash": "5cce18261cec923b892b56dbbd3737a5",
+      "hash": "b7e0674612becd0d6a74d3745bb4fba7",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PetSoul.zip",
       "flat": true
     },
     {
+      "path": "SV_PicImages.zip",
+      "hash": "b598a4995c19f5594ec12b721270a0b0",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PicImages.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PicMap14.zip",
+      "hash": "33cebeb81f695b1cf32ec28da745697c",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PicMap14.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PicMap3.zip",
+      "hash": "7a65ca2710b25616ebc9c51ecc3766f3",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PicMap3.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PokeGame.zip",
+      "hash": "386bb37ea4f0ae773daa57e096369f47",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PokeGame.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PropsCamp.zip",
+      "hash": "4f0b5644723a8e847b5d2739f47e7040",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PropsCamp.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PropsFortress.zip",
+      "hash": "e5b19ed2e32c280adc6942c2e0f87777",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PropsFortress.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PropsMountain.zip",
+      "hash": "d5cb71df8a732a788df05b99ef6470ff",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PropsMountain.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PropsNature.zip",
+      "hash": "ee421bfac2b0a52b2bfe286303250723",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PropsNature.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PropsRuins.zip",
+      "hash": "5b97a6714002a793cc1965366dd72379",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PropsRuins.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PropsSupplies.zip",
+      "hash": "723e7089e9c683d05ea6252b5098b2a1",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PropsSupplies.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PropsVillage.zip",
+      "hash": "6e70d36337082da1754d71ad5f75c342",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PropsVillage.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_PropsWater.zip",
+      "hash": "af02207449b40098bb92b18230f5337d",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_PropsWater.zip",
+      "flat": true
+    },
+    {
       "path": "SV_Quenching.zip",
-      "hash": "a3fcaf39472406921f3872cb032974b1",
+      "hash": "b9f121cc3242113d883baadb2d7cad3d",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Quenching.zip",
       "flat": true
     },
     {
+      "path": "SV_QuickReset.zip",
+      "hash": "80a43e8845dfe88ce332be64f21b2e64",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_QuickReset.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_ResourceIndex.zip",
+      "hash": "e9be25cf650cf06f3f4ac9b48078158d",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_ResourceIndex.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_RideLayers.zip",
+      "hash": "6942de3fc3f5325fef2f498504ba60eb",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_RideLayers.zip",
+      "flat": true
+    },
+    {
       "path": "SV_SeasonalThemes.zip",
-      "hash": "e866127ccee44a37c5a0fa6b9f5d6a1e",
+      "hash": "621ddf9bfa1c751ab51d74941cc642b0",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_SeasonalThemes.zip",
       "flat": true
     },
@@ -278,8 +698,20 @@
       "flat": true
     },
     {
+      "path": "SV_SkillLayer03.zip",
+      "hash": "2b2eef9a018799c4c14adc58e9b78b86",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_SkillLayer03.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_SkillLayer04.zip",
+      "hash": "4fec2329f960b54bb7e616b79eef6e63",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_SkillLayer04.zip",
+      "flat": true
+    },
+    {
       "path": "SV_StatusHud.zip",
-      "hash": "ab63c89858023cdd1e79e5b088e54525",
+      "hash": "f04c121fbb6eebd1d0b2a3c2fd27c1dc",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_StatusHud.zip",
       "flat": true
     },
@@ -291,25 +723,55 @@
     },
     {
       "path": "SV_UiButtons.zip",
-      "hash": "1ca27ab7afd3a94bc6b23082caf045cc",
+      "hash": "9442bf3e9a566fc6ab29dc4e0d335c4b",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_UiButtons.zip",
       "flat": true
     },
     {
       "path": "SV_WheelTabs.zip",
-      "hash": "d91ee9450a8195cd1bf5831313f8d0d5",
+      "hash": "7cf981af63535427e30dca17bd105c20",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_WheelTabs.zip",
       "flat": true
     },
     {
       "path": "SV_XBag.zip",
-      "hash": "0cab88115c68cffedc79fa4090cb2be3",
+      "hash": "97aa00a367bec1f787a3f0fbcabc5061",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_XBag.zip",
       "flat": true
     },
     {
+      "path": "SV_Xmas26Fields.zip",
+      "hash": "ee699c062a4b186f18e74efbb1881caf",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Xmas26Fields.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_Xmas26UI.zip",
+      "hash": "bc1102141f4eb2a4042fdb705414bc10",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Xmas26UI.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_XmasShopTab.zip",
+      "hash": "1368eb7bcde76570ea8cc88882534393",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_XmasShopTab.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_XmasTitles.zip",
+      "hash": "2ae00593fb94f113110426a5f5ed4714",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_XmasTitles.zip",
+      "flat": true
+    },
+    {
+      "path": "SV_XmasWishTree.zip",
+      "hash": "9e31d9656e0bed24442aa41cf983b69b",
+      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_XmasWishTree.zip",
+      "flat": true
+    },
+    {
       "path": "SV_Zodiac.zip",
-      "hash": "1de1354e1d9e180a54bbafba8a11b10a",
+      "hash": "ab16df5f95db8ec8ef72811b4f57acfb",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Zodiac.zip",
       "flat": true
     },
@@ -318,78 +780,77 @@
       "hash": "0fb544fd878f9585f76c7c2c2ccd8ac8",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/TSBot.zip",
       "flat": true
-    },
-    {
-      "path": "Update.zip",
-      "hash": "7674433bf27ad553aea7bf13d7b05373",
-      "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/Update.zip",
-      "flat": true
     }
   ],
   "DWBot": {
-    "version": "1.9.39",
+    "version": "1.9.40",
     "minVersion": "0.0.0",
-    "releaseDate": "2026/11/30",
-    "notes": "- \u6E38\u620F\uFF1A\u4FEE\u5FA9\u5408\u9AD4\u6280\u8207\u7FA4\u9AD4\u6280\u80FD\u6253\u5230\u5DF2\u9663\u4EA1\u76EE\u6A19\u6642\uFF0C\u4ECD\u89F8\u767C\u53D7\u64CA\u88AB\u52D5\uFF08\u5982\u7C21\u96CD\u65CB\u98A8\uFF09\u53CA\u4E5D\u9704\u96F2\u5929\u7B2C 5 \u5C64\u53CD\u50B7\u7684\u554F\u984C\n- \u6E38\u620F\uFF1A\u4FEE\u5FA9\u4E8C\u8F49\u5929\u73E0\u5916\u5708\u5076\u767C\u51FA\u73FE\u91CD\u8907\u6280\u80FD\u7684\u554F\u984C\uFF08\u5DF2\u53D7\u5F71\u97FF\u89D2\u8272\u767B\u5165\u6703\u81EA\u52D5\u4FEE\u6B63\uFF09\n- \u6E38\u620F\uFF1A\u4FEE\u5FA9\u6280\u80FD\u9577\u8AAA\u660E\u6D6E\u6846\u672A\u8A08\u5165\u5927\u5468\u5929\u3001\u56DB\u7CFB\u5143\u7D20\u7CBE\u901A\u3001\u9738\u6C23\u3001\u4ED9\u7AC5\u3001\u968A\u9577\u6280\u7B49\u88AB\u52D5\u50B7\u5BB3\u52A0\u6210\u7684\u554F\u984C\uFF0C\u5DE6\u6846\u300C\u7576\u524D\u50B7\u5BB3\u300D\u8207\u53F3\u6846\u300C\u52A0\u6210\u300D\u5747\u5DF2\u88DC\u9F4A\u986F\u793A\n- \u6E38\u620F\uFF1A\u64F4\u5145\u7269\u54C1\u6B04\uFF08\u7B2C 26\uFF5E75 \u683C\uFF09\u73FE\u5728\u53EF\u4EE5\u76F4\u63A5\u4F7F\u7528\u7269\u63DB\u661F\u79FB\u7B26\u3001\u9078\u53D6\u64F4\u5145\u6B04\u88DD\u5099\uFF0C\u6B66\u5C07\u8F49\u751F\u4E5F\u80FD\u76F4\u63A5\u8B80\u53D6\u64F4\u5145\u6B04\u5167\u7684\u8F49\u751F\u9053\u5177\n- \u6E38\u620F\uFF1A\u512A\u5316\u9748\u77F3\u7CBE\u7149\u2014\u2014\u7B2C\u516D\u683C\u7D0B\u7AE0\u958B\u653E\u4FEE\u5FA9\u8207\u91CD\u7F6E\uFF0C\u4FEE\u6B63\u9748\u77F3\u8F49\u79FB\u5206\u9801\u8207\u8986\u84CB\u968E\u6578\u986F\u793A\uFF0C\u958B\u653E\u4E0A\u9650\u7DAD\u6301 \u002B15\n- \u6E38\u620F\uFF1A\u4FEE\u5FA9\u6B66\u5C07 /petinfo \u8207 BOT \u990A\u6210\u8A18\u9304\u8AA4\u5C07\u6B21\u6578\u6A19\u6210\u300C\u592A\u4E0A\u300D\u7684\u554F\u984C\uFF0C\u62C6\u958B\u986F\u793A\u300C\u6607\u83EF\u4E39\u300D\u300C\u9032\u968E\u6607\u83EF\u4E39\u300D\u4E26\u88DC\u4E0A\u300C\u9818\u609F\u4E39\u300D\u4F7F\u7528\u6B21\u6578\u8207\u4E0A\u9650\n- BOT\uFF1A\u4FEE\u5FA9\u6230\u9B25\u4E2D\u5076\u767C\u51FA\u6230\u6B66\u5C07\u300C\u4F11\u606F\uFF0F\u51FA\u6230\u300D\u986F\u793A\u4E0D\u540C\u6B65\u7684\u554F\u984C\uFF0C\u73FE\u5728\u6703\u81EA\u52D5\u6821\u6E96\n- BOT\uFF1A\u88DC\u5168 PVP \u53EC\u559A\u7D0B\u7AE0\u4F7F\u7528\u4E00\u6B21\u5373\u788E\u5F8C\u7684\u81EA\u52D5\u63DB\u7AE0\u8207\u7F3A\u7AE0\u88DC\u8CA8",
+    "releaseDate": "2026/12/24",
+    "notes": "12/24 維護更新內容\n\n更新前請先關閉所有遊戲與 BOT 視窗，再開啟 DW多開器執行更新。遊戲調整與活動將在伺服器維護完成後依公告時程生效，維護時間另行公告。\n\n【四職業平衡調整】\n\n- 霸王：「霸氣」滿級時，普攻與攻智雙修技能傷害提高 12%。「力拔山兮」改為累積怒氣，攻擊命中或受到傷害各累積 1 點。集滿 3 點後，下次攻擊消耗全部怒氣，滿級時對每個目標的傷害提高 20%。\n- 俠客：對敵人施放技能未命中時，下一個技能的命中率提高 20 個百分點。生命值不高於 30% 時，滿級「心眼奕敵」對普攻與可閃躲的物理技能提供 35 個百分點的閃避加成，敵方命中可抵銷部分效果。\n- 仙人：滿級「仙竅」使可攻擊至少 5 個目標的群體法術在暴擊時額外提高 15% 暴擊傷害。滿級「化血還魂」可用 SP 抵擋最多 40% 的傷害，每 1 點 SP 抵擋 3 點傷害。每次抵擋成功，自身傷害提高 2%，本場戰鬥最多累積 10 層。\n- 賢士：「用計」強化投射技能，「智取」強化非投射的單體物理與法術技能（不含普攻），「策動」強化群體法術。滿級時對應傷害提高 25%，同一招只套用一種加成。滿級「禦敵」讓人物與武將受到的傷害都降低 20%。組隊時只看隊長的心法，未組隊時自己與出戰武將也能受益。\n- 賢士擔任隊長或一人帶四名武將出戰時，自身施放的治療量提高 15%，所有技能命中率提高 10 個百分點。一般單人出戰時這兩項加成減半，組隊但未擔任隊長時不生效。\n\n【遊戲調整】\n\n- 遊戲：首批十二將專武與無雙調整，包含司馬懿、劉備、孫權、張飛、黃忠、郭嘉、貂蟬、孫堅、張遼、呂蒙、許褚、甘寧，技能與專武說明一併更新。\n- 遊戲：貂蟬「離間計」改為讓敵方攻擊最高者攻擊自己的隊友，並取代其當回合原本的行動。\n- 遊戲：郭嘉「靜心拂塵」依整場累計失血提高暴擊傷害與技能傷害，最多 25 層，治療後不會清除層數。\n- 遊戲：張飛「萬夫莫敵」對智力比自己高的敵人追加傷害，滿級按智力差的 2 倍計算、上限 2,000，這段傷害可以暴擊。\n- 遊戲：司馬懿無雙滿級每回合末有 35% 機率解除自身減益與控制；「弧光劍」每回合首次受傷減少 25%，並反彈傷害，無雙成功解除自身控制後可累積命中加成。\n- 遊戲：調整「岩怪」的亂敏效果，命中後行動按 1 敏重新排序，當回合尚未出手者立即生效，並限制合擊、合體與先手效果。\n- 遊戲：世界 BOSS 主帥生命值提高為原本的 2 倍，每回合回滿生命的規則維持不變。\n- 遊戲：每月兌換可選「金磚優先、吞幣補差」或「全用吞幣」，沒有額外加價，兩種付款共用當月兌換次數。\n- 遊戲：魔晶支援指定數量批量合成，預設 1 顆；合成動畫可自行開關並記住設定。中級魔晶直接灌注的經驗較高，合成前請先確認用途。\n- 遊戲：商城「功能 → 能力」新增「天珠重塑卷」，每張 3,000 商城點數。二轉、三轉角色可使用道具選擇天珠分配，確認後消耗 1 張，取消不消耗。重塑後須重新分配六圍、一般技能及天珠；召喚、特殊技能與三轉光暗技能保留，不補發天珠、不退碎片。\n- 遊戲：改善玉符開啟、強化、吞噬、回爐及經驗池操作，修正部分消耗、經驗與重新登入後數量不一致的問題。\n- 遊戲：陣營試煉可查看全隊通關與剩餘次數。每人每塔 10 次，突破個人最高層或每週一恢復次數，掃蕩不扣次。\n- 遊戲：陣營試煉重置費用按每人每週九塔合計次數計算，第 1 次 20 萬遊戲幣、第 2 次 50 萬遊戲幣、第 3 次 200 商城點數，第 4 次起每次 1,000 商城點數。\n- 遊戲：修正武將租用到期判定與重複領取問題、坐騎馴化確認視窗綠底及部分介面顯示。\n- 遊戲：積分商店補上三星、四星、五星玉符及首領玉符，依各檔積分購買；同步嫦娥的強化石、吳剛的強化石與丁原的金鎖片。\n\n【玩法與活動】\n\n- 活動｜「地獄十八層」開放。可單人挑戰，或由五位二轉 200 級的角色組成固定隊伍。每次由一人帶武將出戰，另外四人提供光環及助戰技能，離線也能助戰。戰鬥結束後可換人挑戰，五人共享進度。\n- 玩法｜從十四種流派中選擇主命途，沿途選卡、破盾並應對各層刑罰。戰敗可保留卡牌重試本層。通關十八層後，可再挑戰五重無間。\n- 獎勵｜各層每月首次通關，固定隊伍五人各領一份。可獲淬煉材料、仙丹、承軒羽毛、希華冰晶及地獄結晶。結晶可兌換銘晶、玉符與指定首領玉符。每月 1 日 11:01 維護後重置進度，未用完的結晶可保留。\n- 活動：聖誕送禮與聖誕危機於 12/24 13:00 至 2027/01/01 13:00 開放。完成送禮可領聖誕造型與聖誕老人金鎖片；完成聖誕危機可領聖誕壞公公布偶、金鎖片、將星與戰法禮盒等獎勵。\n- 活動：新增八日「聖誕許願樹」，12/24 13:00 至 12/31 開放，已激活帳號每日簽到可領 10 隻許願襪，替喜歡的獎品投票。隔日結算得票最高的獎品，已激活帳號可領取一份，忘記投票也能領。獎品均不可交易，領獎至 2027/01/03 23:59:59。\n- 活動：12/25 已激活帳號簽到加送「聖誕溫馨禮包」。\n- 活動：討伐戰「聖誕挑戰」於 12/24 13:00 開始，本期至 12/26；諸葛亮聖誕每日任務開放至 12/31。\n- 活動：「銀鈴飛雪」主題於 12/24 13:00 至 2027/01/01 00:00 開放；坐騎投票於 12/24 13:00 至 2027/01/23 23:59:59 開放。\n- 活動：新年紅包雨於 2027/01/01 至 01/03，每日 08:00 至 24:00 開放，每半小時在幽州、涿郡等活動地圖落下紅包。\n\n【BOT 更新】\n\n- BOT：本次更新至 1.9.40，請先關閉 BOT 再執行更新。\n- BOT：新增自動領悟丹，可指定武將、屬性及本次最多使用幾顆，預設 1 顆。交易中暫停；換將、缺藥或重新登入後需重新設定，不會自動使用昇華丹。\n- BOT：自動練級方案可保存至自己的帳號，換電腦也能讀取，並可套用至其他隊伍；讀取後不會自動開始掛機。\n- BOT：新增 DW 腳本對話方案，可搭配心魔、曹操等對話流程使用。使用中若遇到卡住、沒有反應或選項異常，歡迎附上 NPC、操作步驟及截圖回報。\n- BOT：腳本可向 NPC 購買或補足指定道具，確認物品收到後才繼續；結果不明時停止，避免重複購買。\n- BOT：二喬、擂台、董卓、九霄及武鬥支援組隊斷線後回退重打，需搭配自動重連設定。\n- BOT：兌換內容與遊戲內同步，道具搜尋補齊擴展背包及錢莊各頁；戰鬥條件增加自身、敵方與友方玩法狀態。\n- BOT：修正部分帳號無法登入、登入後連線按鈕不正確、兌換說明亂碼，以及禮物箱取出後仍顯示物品的問題。\n- BOT：修正換戰法、出戰及交易換將後，武將技能或資料未更新；改善練級點位載入與遠端設定清單顯示。\n- BOT：修正腳本刷新或停止後卡住、NPC 傳送後流程中斷、董卓郭嘉線進度判斷，以及快遞與存取流程無法繼續的問題。\n- BOT：修正既有地獄腳本選卡、連敗停止及當月結算後仍繼續執行的問題。\n- BOT：原生版修正部分按鈕無反應、視窗無法關閉、介面遮擋與選單點擊到後方地圖的問題。\n- BOT：另提供「DWBOT_低内存占用测试版本」原生測試版，玩家可自行選擇使用，不強制更換。使用前請先關閉原本的 BOT；原生測試版後續請依公告下載更新，遇到異常歡迎回報。\n\n- 其他：更多更新內容請參閱百科，並於遊戲內實際體驗。",
     "exeUrl": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/DWBot.exe",
-    "exeMd5": "ddf445f1c22dd9b8564ce6408be35b9a",
-    "exeSize": 26545680,
-    "desktopVersion": "1.9.39",
+    "exeMd5": "b61f03a8eeb13e24f5d67fc60f2211af",
+    "exeSize": 26277392,
+    "desktopVersion": "1.9.40",
     "changelog": [
+      {
+        "version": "1.9.40",
+        "date": "2026/12/24",
+        "notes": "12/24 維護更新內容\n\n更新前請先關閉所有遊戲與 BOT 視窗，再開啟 DW多開器執行更新。遊戲調整與活動將在伺服器維護完成後依公告時程生效，維護時間另行公告。\n\n【四職業平衡調整】\n\n- 霸王：「霸氣」滿級時，普攻與攻智雙修技能傷害提高 12%。「力拔山兮」改為累積怒氣，攻擊命中或受到傷害各累積 1 點。集滿 3 點後，下次攻擊消耗全部怒氣，滿級時對每個目標的傷害提高 20%。\n- 俠客：對敵人施放技能未命中時，下一個技能的命中率提高 20 個百分點。生命值不高於 30% 時，滿級「心眼奕敵」對普攻與可閃躲的物理技能提供 35 個百分點的閃避加成，敵方命中可抵銷部分效果。\n- 仙人：滿級「仙竅」使可攻擊至少 5 個目標的群體法術在暴擊時額外提高 15% 暴擊傷害。滿級「化血還魂」可用 SP 抵擋最多 40% 的傷害，每 1 點 SP 抵擋 3 點傷害。每次抵擋成功，自身傷害提高 2%，本場戰鬥最多累積 10 層。\n- 賢士：「用計」強化投射技能，「智取」強化非投射的單體物理與法術技能（不含普攻），「策動」強化群體法術。滿級時對應傷害提高 25%，同一招只套用一種加成。滿級「禦敵」讓人物與武將受到的傷害都降低 20%。組隊時只看隊長的心法，未組隊時自己與出戰武將也能受益。\n- 賢士擔任隊長或一人帶四名武將出戰時，自身施放的治療量提高 15%，所有技能命中率提高 10 個百分點。一般單人出戰時這兩項加成減半，組隊但未擔任隊長時不生效。\n\n【遊戲調整】\n\n- 遊戲：首批十二將專武與無雙調整，包含司馬懿、劉備、孫權、張飛、黃忠、郭嘉、貂蟬、孫堅、張遼、呂蒙、許褚、甘寧，技能與專武說明一併更新。\n- 遊戲：貂蟬「離間計」改為讓敵方攻擊最高者攻擊自己的隊友，並取代其當回合原本的行動。\n- 遊戲：郭嘉「靜心拂塵」依整場累計失血提高暴擊傷害與技能傷害，最多 25 層，治療後不會清除層數。\n- 遊戲：張飛「萬夫莫敵」對智力比自己高的敵人追加傷害，滿級按智力差的 2 倍計算、上限 2,000，這段傷害可以暴擊。\n- 遊戲：司馬懿無雙滿級每回合末有 35% 機率解除自身減益與控制；「弧光劍」每回合首次受傷減少 25%，並反彈傷害，無雙成功解除自身控制後可累積命中加成。\n- 遊戲：調整「岩怪」的亂敏效果，命中後行動按 1 敏重新排序，當回合尚未出手者立即生效，並限制合擊、合體與先手效果。\n- 遊戲：世界 BOSS 主帥生命值提高為原本的 2 倍，每回合回滿生命的規則維持不變。\n- 遊戲：每月兌換可選「金磚優先、吞幣補差」或「全用吞幣」，沒有額外加價，兩種付款共用當月兌換次數。\n- 遊戲：魔晶支援指定數量批量合成，預設 1 顆；合成動畫可自行開關並記住設定。中級魔晶直接灌注的經驗較高，合成前請先確認用途。\n- 遊戲：商城「功能 → 能力」新增「天珠重塑卷」，每張 3,000 商城點數。二轉、三轉角色可使用道具選擇天珠分配，確認後消耗 1 張，取消不消耗。重塑後須重新分配六圍、一般技能及天珠；召喚、特殊技能與三轉光暗技能保留，不補發天珠、不退碎片。\n- 遊戲：改善玉符開啟、強化、吞噬、回爐及經驗池操作，修正部分消耗、經驗與重新登入後數量不一致的問題。\n- 遊戲：陣營試煉可查看全隊通關與剩餘次數。每人每塔 10 次，突破個人最高層或每週一恢復次數，掃蕩不扣次。\n- 遊戲：陣營試煉重置費用按每人每週九塔合計次數計算，第 1 次 20 萬遊戲幣、第 2 次 50 萬遊戲幣、第 3 次 200 商城點數，第 4 次起每次 1,000 商城點數。\n- 遊戲：修正武將租用到期判定與重複領取問題、坐騎馴化確認視窗綠底及部分介面顯示。\n- 遊戲：積分商店補上三星、四星、五星玉符及首領玉符，依各檔積分購買；同步嫦娥的強化石、吳剛的強化石與丁原的金鎖片。\n\n【玩法與活動】\n\n- 活動｜「地獄十八層」開放。可單人挑戰，或由五位二轉 200 級的角色組成固定隊伍。每次由一人帶武將出戰，另外四人提供光環及助戰技能，離線也能助戰。戰鬥結束後可換人挑戰，五人共享進度。\n- 玩法｜從十四種流派中選擇主命途，沿途選卡、破盾並應對各層刑罰。戰敗可保留卡牌重試本層。通關十八層後，可再挑戰五重無間。\n- 獎勵｜各層每月首次通關，固定隊伍五人各領一份。可獲淬煉材料、仙丹、承軒羽毛、希華冰晶及地獄結晶。結晶可兌換銘晶、玉符與指定首領玉符。每月 1 日 11:01 維護後重置進度，未用完的結晶可保留。\n- 活動：聖誕送禮與聖誕危機於 12/24 13:00 至 2027/01/01 13:00 開放。完成送禮可領聖誕造型與聖誕老人金鎖片；完成聖誕危機可領聖誕壞公公布偶、金鎖片、將星與戰法禮盒等獎勵。\n- 活動：新增八日「聖誕許願樹」，12/24 13:00 至 12/31 開放，已激活帳號每日簽到可領 10 隻許願襪，替喜歡的獎品投票。隔日結算得票最高的獎品，已激活帳號可領取一份，忘記投票也能領。獎品均不可交易，領獎至 2027/01/03 23:59:59。\n- 活動：12/25 已激活帳號簽到加送「聖誕溫馨禮包」。\n- 活動：討伐戰「聖誕挑戰」於 12/24 13:00 開始，本期至 12/26；諸葛亮聖誕每日任務開放至 12/31。\n- 活動：「銀鈴飛雪」主題於 12/24 13:00 至 2027/01/01 00:00 開放；坐騎投票於 12/24 13:00 至 2027/01/23 23:59:59 開放。\n- 活動：新年紅包雨於 2027/01/01 至 01/03，每日 08:00 至 24:00 開放，每半小時在幽州、涿郡等活動地圖落下紅包。\n\n【BOT 更新】\n\n- BOT：本次更新至 1.9.40，請先關閉 BOT 再執行更新。\n- BOT：新增自動領悟丹，可指定武將、屬性及本次最多使用幾顆，預設 1 顆。交易中暫停；換將、缺藥或重新登入後需重新設定，不會自動使用昇華丹。\n- BOT：自動練級方案可保存至自己的帳號，換電腦也能讀取，並可套用至其他隊伍；讀取後不會自動開始掛機。\n- BOT：新增 DW 腳本對話方案，可搭配心魔、曹操等對話流程使用。使用中若遇到卡住、沒有反應或選項異常，歡迎附上 NPC、操作步驟及截圖回報。\n- BOT：腳本可向 NPC 購買或補足指定道具，確認物品收到後才繼續；結果不明時停止，避免重複購買。\n- BOT：二喬、擂台、董卓、九霄及武鬥支援組隊斷線後回退重打，需搭配自動重連設定。\n- BOT：兌換內容與遊戲內同步，道具搜尋補齊擴展背包及錢莊各頁；戰鬥條件增加自身、敵方與友方玩法狀態。\n- BOT：修正部分帳號無法登入、登入後連線按鈕不正確、兌換說明亂碼，以及禮物箱取出後仍顯示物品的問題。\n- BOT：修正換戰法、出戰及交易換將後，武將技能或資料未更新；改善練級點位載入與遠端設定清單顯示。\n- BOT：修正腳本刷新或停止後卡住、NPC 傳送後流程中斷、董卓郭嘉線進度判斷，以及快遞與存取流程無法繼續的問題。\n- BOT：修正既有地獄腳本選卡、連敗停止及當月結算後仍繼續執行的問題。\n- BOT：原生版修正部分按鈕無反應、視窗無法關閉、介面遮擋與選單點擊到後方地圖的問題。\n- BOT：另提供「DWBOT_低内存占用测试版本」原生測試版，玩家可自行選擇使用，不強制更換。使用前請先關閉原本的 BOT；原生測試版後續請依公告下載更新，遇到異常歡迎回報。\n\n- 其他：更多更新內容請參閱百科，並於遊戲內實際體驗。"
+      },
       {
         "version": "1.9.39.1",
         "date": "2026/12/9",
-        "notes": "- \u904A\u6232\uFF1A\u66F4\u65B0 12 \u6708\u6D3B\u52D5\u514C\u63DB\u734E\u52F5"
+        "notes": "- 遊戲：更新 12 月活動兌換獎勵"
       },
       {
         "version": "1.9.39",
         "date": "2026/11/30",
-        "notes": "- \u6E38\u620F\uFF1A\u4FEE\u5FA9\u5408\u9AD4\u6280\u8207\u7FA4\u9AD4\u6280\u80FD\u6253\u5230\u5DF2\u9663\u4EA1\u76EE\u6A19\u6642\uFF0C\u4ECD\u89F8\u767C\u53D7\u64CA\u88AB\u52D5\uFF08\u5982\u7C21\u96CD\u65CB\u98A8\uFF09\u53CA\u4E5D\u9704\u96F2\u5929\u7B2C 5 \u5C64\u53CD\u50B7\u7684\u554F\u984C\n- \u6E38\u620F\uFF1A\u4FEE\u5FA9\u4E8C\u8F49\u5929\u73E0\u5916\u5708\u5076\u767C\u51FA\u73FE\u91CD\u8907\u6280\u80FD\u7684\u554F\u984C\uFF08\u5DF2\u53D7\u5F71\u97FF\u89D2\u8272\u767B\u5165\u6703\u81EA\u52D5\u4FEE\u6B63\uFF09\n- \u6E38\u620F\uFF1A\u4FEE\u5FA9\u6280\u80FD\u9577\u8AAA\u660E\u6D6E\u6846\u672A\u8A08\u5165\u5927\u5468\u5929\u3001\u56DB\u7CFB\u5143\u7D20\u7CBE\u901A\u3001\u9738\u6C23\u3001\u4ED9\u7AC5\u3001\u968A\u9577\u6280\u7B49\u88AB\u52D5\u50B7\u5BB3\u52A0\u6210\u7684\u554F\u984C\uFF0C\u5DE6\u6846\u300C\u7576\u524D\u50B7\u5BB3\u300D\u8207\u53F3\u6846\u300C\u52A0\u6210\u300D\u5747\u5DF2\u88DC\u9F4A\u986F\u793A\n- \u6E38\u620F\uFF1A\u64F4\u5145\u7269\u54C1\u6B04\uFF08\u7B2C 26\uFF5E75 \u683C\uFF09\u73FE\u5728\u53EF\u4EE5\u76F4\u63A5\u4F7F\u7528\u7269\u63DB\u661F\u79FB\u7B26\u3001\u9078\u53D6\u64F4\u5145\u6B04\u88DD\u5099\uFF0C\u6B66\u5C07\u8F49\u751F\u4E5F\u80FD\u76F4\u63A5\u8B80\u53D6\u64F4\u5145\u6B04\u5167\u7684\u8F49\u751F\u9053\u5177\n- \u6E38\u620F\uFF1A\u512A\u5316\u9748\u77F3\u7CBE\u7149\u2014\u2014\u7B2C\u516D\u683C\u7D0B\u7AE0\u958B\u653E\u4FEE\u5FA9\u8207\u91CD\u7F6E\uFF0C\u4FEE\u6B63\u9748\u77F3\u8F49\u79FB\u5206\u9801\u8207\u8986\u84CB\u968E\u6578\u986F\u793A\uFF0C\u958B\u653E\u4E0A\u9650\u7DAD\u6301 \u002B15\n- \u6E38\u620F\uFF1A\u4FEE\u5FA9\u6B66\u5C07 /petinfo \u8207 BOT \u990A\u6210\u8A18\u9304\u8AA4\u5C07\u6B21\u6578\u6A19\u6210\u300C\u592A\u4E0A\u300D\u7684\u554F\u984C\uFF0C\u62C6\u958B\u986F\u793A\u300C\u6607\u83EF\u4E39\u300D\u300C\u9032\u968E\u6607\u83EF\u4E39\u300D\u4E26\u88DC\u4E0A\u300C\u9818\u609F\u4E39\u300D\u4F7F\u7528\u6B21\u6578\u8207\u4E0A\u9650\n- BOT\uFF1A\u4FEE\u5FA9\u6230\u9B25\u4E2D\u5076\u767C\u51FA\u6230\u6B66\u5C07\u300C\u4F11\u606F\uFF0F\u51FA\u6230\u300D\u986F\u793A\u4E0D\u540C\u6B65\u7684\u554F\u984C\uFF0C\u73FE\u5728\u6703\u81EA\u52D5\u6821\u6E96\n- BOT\uFF1A\u88DC\u5168 PVP \u53EC\u559A\u7D0B\u7AE0\u4F7F\u7528\u4E00\u6B21\u5373\u788E\u5F8C\u7684\u81EA\u52D5\u63DB\u7AE0\u8207\u7F3A\u7AE0\u88DC\u8CA8"
+        "notes": "- 游戏：修復合體技與群體技能打到已陣亡目標時，仍觸發受擊被動（如簡雍旋風）及九霄雲天第 5 層反傷的問題\n- 游戏：修復二轉天珠外圈偶發出現重複技能的問題（已受影響角色登入會自動修正）\n- 游戏：修復技能長說明浮框未計入大周天、四系元素精通、霸氣、仙竅、隊長技等被動傷害加成的問題，左框「當前傷害」與右框「加成」均已補齊顯示\n- 游戏：擴充物品欄（第 26～75 格）現在可以直接使用物換星移符、選取擴充欄裝備，武將轉生也能直接讀取擴充欄內的轉生道具\n- 游戏：優化靈石精煉——第六格紋章開放修復與重置，修正靈石轉移分頁與覆蓋階數顯示，開放上限維持 +15\n- 游戏：修復武將 /petinfo 與 BOT 養成記錄誤將次數標成「太上」的問題，拆開顯示「昇華丹」「進階昇華丹」並補上「領悟丹」使用次數與上限\n- BOT：修復戰鬥中偶發出戰武將「休息／出戰」顯示不同步的問題，現在會自動校準\n- BOT：補全 PVP 召喚紋章使用一次即碎後的自動換章與缺章補貨"
       },
       {
         "version": "1.9.38",
         "date": "2026/11/28",
-        "notes": "- \u6E38\u620F\uFF1A\u9748\u77F3\u7CBE\u7149\u7684\u7B2C\u516D\u683C\uFF08\u7D0B\u7AE0\uFF09\u4E5F\u80FD\u7CBE\u7149\u4E86\uFF1B\u7CBE\u7149\u6210\u529F\u7684\u63D0\u793A\u4F1A\u663E\u793A\u8FD9\u6B21\u7CBE\u7149\u5230\u51E0\u9636\n- \u6E38\u620F\uFF1A\u4E00\u4EBA\u56DB\u5BA0\u53EF\u4EE5\u5728\u961F\u4F0D\u7A97\u300C\u56DB\u5BF5\u51FA\u6230\u300D\u91CC\u6311\u51FA\u6218\u7684 4 \u53EA\u6B66\u5C06\uFF08\u4ECE\u961F\u4F0D\u3001\u9A6C\u8F66\u3001\u65C5\u9986\u91CC\u9009\uFF09\uFF1B\u56DB\u5BA0\u5F00\u5173\u4F1A\u8BB0\u4F4F\uFF0C\u91CD\u65B0\u767B\u5165\u4E0D\u7528\u518D\u5F00\uFF1B\u540D\u5355\u4E0A\u7684\u6B66\u5C06\u4E0D\u5728\u8EAB\u8FB9\u65F6\uFF0C\u767B\u5F55\u548C\u5F00\u6218\u4F1A\u63D0\u793A\n- \u6E38\u620F\uFF1A\u66F4\u591A\u529F\u80FD\u5DE6\u8FB9\u7684\u6309\u94AE\u680F\u53EF\u4EE5\u62D6\u52A8\u3001\u7528\u6EDA\u8F6E\u6EDA\u52A8\n- \u6E38\u620F\uFF1A\u62C9\u9738\u653E\u5BBD\u5230 200 \u7EA7\u4E5F\u80FD\u73A9\n- \u6E38\u620F\uFF1A\u6446\u644A\u6700\u591A 25 \u9879\uFF08\u80FD\u6446\u51E0\u9879\u770B\u8CB7\u8CE3\u8853\u7B49\u7EA7\uFF09\uFF0C\u5356\u5BB6\u754C\u9762\u6BCF\u9875 7 \u9879\n- \u6E38\u620F\uFF1A\u4FEE\u590D\u9644\u9B54 \u98A8\u5DFD \u002B \u706B\u96E2 \u7684\u6E85\u5C04\u4F24\u5BB3\u8FDC\u4F4E\u4E8E\u8BF4\u660E\uFF0C\u73B0\u5728\u6309\u6700\u7EC8\u4F24\u5BB3\u8BA1\u7B97\n- \u6E38\u620F\uFF1A\u4E16\u754CBOSS \u6BCF 4 \u56DE\u5408\u53D8\u5F3A\uFF08\u9020\u6210\u4F24\u5BB3 \u002B10%\u3001\u53D7\u5230\u4F24\u5BB3 \u22125%\uFF0C\u6700\u591A \u221250%\uFF09\uFF0C\u73B0\u5728\u4F1A\u516C\u544A\u51FA\u6765\n- \u6E38\u620F\uFF1A\u5FC3\u5C6C\u6027\u81EA\u5E26\u7684 10% \u683C\u64CB\uFF0C\u6218\u6597\u4E2D\u7684\u5C5E\u6027\u4E5F\u4F1A\u663E\u793A\u4E86\n- \u6E38\u620F\uFF1A\u6B66\u5C06\u7684\u517B\u6210\u8BB0\u5F55\u91CC\u53EF\u4EE5\u770B\u5230\u91CD\u751F\u6B21\u6570\n- \u6E38\u620F\uFF1A\u694A\u6229\u4E13\u6B66\u300C\u767D\u864E\u7D2F\u8A08\u300D\u7684\u8FDB\u5EA6\u6539\u5230\u56DE\u5408\u7ED3\u675F\u65F6\u63D0\u793A\uFF0C\u4E0D\u518D\u4E00\u76F4\u663E\u793A 0%\n- BOT\uFF1A\u6446\u644A\u9762\u677F\u663E\u793A\u8CB7\u8CE3\u8853\u7B49\u7EA7\u548C\u80FD\u6446\u51E0\u9879\uFF0C\u5168\u9009\u3001\u624B\u9009\u90FD\u4E0D\u4F1A\u8D85\u8FC7\u4E0A\u9650\n- BOT\uFF1A\u300C\u6BCF\u5468\u6D3B\u52A8\u300DNPC\u64C2\u53F0\u9886\u4E86\u5956\u52B1\u5C31\u7B97\u672C\u5468\u6253\u5B8C\uFF08\u539F\u6765\u4E00\u76F4\u663E\u793A\u6CA1\u6253\u5B8C\uFF09\n- BOT\uFF1A\u4FEE\u590D\u53F7\u65AD\u7EBF\u91CD\u8FDE\u540E\uFF0C\u65E7\u53F7\u7684\u6570\u636E\u8FD8\u5728\u5185\u5B58\u91CC\u591A\u7559\u51E0\u5206\u949F\n- BOT\uFF1A\u6218\u62A5\u5360\u7528\u7684\u5185\u5B58\u548C CPU \u66F4\u5C11"
+        "notes": "- 游戏：靈石精煉的第六格（紋章）也能精煉了；精煉成功的提示会显示这次精煉到几阶\n- 游戏：一人四宠可以在队伍窗「四寵出戰」里挑出战的 4 只武将（从队伍、马车、旅馆里选）；四宠开关会记住，重新登入不用再开；名单上的武将不在身边时，登录和开战会提示\n- 游戏：更多功能左边的按钮栏可以拖动、用滚轮滚动\n- 游戏：拉霸放宽到 200 级也能玩\n- 游戏：摆摊最多 25 项（能摆几项看買賣術等级），卖家界面每页 7 项\n- 游戏：修复附魔 風巽 + 火離 的溅射伤害远低于说明，现在按最终伤害计算\n- 游戏：世界BOSS 每 4 回合变强（造成伤害 +10%、受到伤害 −5%，最多 −50%），现在会公告出来\n- 游戏：心屬性自带的 10% 格擋，战斗中的属性也会显示了\n- 游戏：武将的养成记录里可以看到重生次数\n- 游戏：楊戩专武「白虎累計」的进度改到回合结束时提示，不再一直显示 0%\n- BOT：摆摊面板显示買賣術等级和能摆几项，全选、手选都不会超过上限\n- BOT：「每周活动」NPC擂台领了奖励就算本周打完（原来一直显示没打完）\n- BOT：修复号断线重连后，旧号的数据还在内存里多留几分钟\n- BOT：战报占用的内存和 CPU 更少"
       },
       {
         "version": "1.9.37",
         "date": "2026/11/27",
-        "notes": "- BOT\uFF1A\u4FEE\u590D\u300C\u81EA\u52A8\u7EC3\u7EA7\u300D\u6709\u65F6\u8FD8\u6CA1\u5230\u7B49\u7EA7\u5C31\u6362\u5230\u4E0B\u4E00\u6BB5\u7684\u811A\u672C\uFF1A\u961F\u91CC\u6709\u53F7\u6CA1\u4E0A\u7EBF\u3001\u6B66\u5C06\u4F11\u606F\u65F6\u4E0D\u518D\u63D0\u524D\u6362\uFF1B\u4E00\u4EBA\u56DB\u5BA0\u6309 4 \u53EA\u6B66\u5C06\u7B97\n- BOT\uFF1A\u4FEE\u590D\u5207\u8FC7\u591A\u4E2A\u53F7\u4EE5\u540E\uFF0C\u6253\u5F00\u70B9\u6570\u5546\u57CE\u3001\u626D\u86CB\u3001\u62C9\u9738\u4F1A\u53E0\u5F00\u597D\u51E0\u5C42\u3001\u753B\u9762\u53D1\u9ED1\u9519\u4E71\n- BOT\uFF1A\u4FEE\u590D\u300C\u4EBA\u7269\u300D\u9875\u7528\u4E0D\u4E86\u767D\u8272\uFF5E\u85CF\u7D2B\u7D93\u9A57\u4E39\u7B49\u7D93\u9A57\u4E39\uFF081.9.36 \u8BEF\u62E6\u6210\u53EA\u80FD\u7ED9\u6B66\u5C06\u7528\uFF09\n- BOT\uFF1A\u4FEE\u590D\u5176\u5B83\u4E00\u4E9B\u5C0F\u95EE\u9898"
+        "notes": "- BOT：修复「自动练级」有时还没到等级就换到下一段的脚本：队里有号没上线、武将休息时不再提前换；一人四宠按 4 只武将算\n- BOT：修复切过多个号以后，打开点数商城、扭蛋、拉霸会叠开好几层、画面发黑错乱\n- BOT：修复「人物」页用不了白色～藏紫經驗丹等經驗丹（1.9.36 误拦成只能给武将用）\n- BOT：修复其它一些小问题"
       },
       {
         "version": "1.9.36",
         "date": "2026/11/24",
-        "notes": "- \u6E38\u620F\uFF1A\u6280\u80FD\u8BE6\u7EC6\u4ECB\u7ECD\u6539\u6210\u5728\u6280\u80FD\u4E0A\u70B9\u53F3\u952E\u624D\u663E\u793A\uFF0C\u9F20\u6807\u79FB\u8FC7\u53BB\u4E0D\u4F1A\u518D\u5F39\u51FA\u6765\u6321\u4F4F\u6280\u80FD\u680F\n- \u6E38\u620F\uFF1A\u4FEE\u590D\u548C BOT \u7684\u53F7\u4EA4\u6613\u5B8C\uFF0C\u6362\u53E6\u4E00\u4E2A\u53F7\u518D\u4EA4\u6613\u65F6\u4E0D\u8DF3\u4EA4\u6613\u7A97\uFF1B\u5BF9\u65B9\u6B63\u5728\u6218\u6597\u3001\u5BF9\u8BDD\u4E2D\u4E0D\u80FD\u4EA4\u6613\u65F6\u4F1A\u63D0\u793A\u539F\u56E0\n- \u6E38\u620F\uFF1A\u4FEE\u590D\u9023\u64CA\u7684\u7B2C\u4E8C\u4E0B\u6709\u65F6\u88AB\u522B\u4EBA\u63D2\u961F\uFF0C\u73B0\u5728\u4E24\u4E0B\u4F1A\u8FDE\u7740\u51FA\u624B\n- \u6E38\u620F\uFF1A\u6B66\u5C06\u5403\u4E0D\u4E86\u9818\u609F\u4E39\u65F6\u4F1A\u8BF4\u660E\u539F\u56E0\uFF08\u9886\u609F\u4E39\u5DF2\u5403\u6EE1 20 \u9897\u3001200 \u7EA7\u4E14\u6607\u83EF\u4E39\u5DF2\u5403\u6EE1\u3001\u4E0A\u4E00\u9897\u8FD8\u6CA1\u751F\u6548\uFF09\n- BOT\uFF1A\u300C\u6E38\u620F\u529F\u80FD\u300D\u65B0\u589E\u300C\u6BCF\u5468\u6D3B\u52A8\u300D\uFF0C\u53EF\u4EE5\u770B\u961F\u91CC\u6BCF\u4E2A\u53F7\u672C\u5468\u54EA\u4E9B\u5468\u6D3B\u52A8\u6253\u5B8C\u4E86\u3001\u54EA\u4E9B\u8FD8\u6CA1\u6253\u5B8C\n- BOT\uFF1A\u300C\u6E38\u620F\u529F\u80FD\u300D\u65B0\u589E\u300C\u81EA\u52A8\u7EC3\u7EA7\u300D\uFF0C\u6BCF\u6BB5\u8BBE\u4E00\u4E2A\u6761\u4EF6\uFF08\u5168\u961F\u89D2\u8272\u3001\u67D0\u4E2A\u89D2\u8272\u3001\u5168\u961F\u51FA\u6218\u6B66\u5C06\u6216\u67D0\u4E2A\u6B66\u5C06\u5230\u51E0\u7EA7\uFF09\u548C\u4E00\u4E2A\u811A\u672C\uFF0C\u5230\u7EA7\u4E86\u961F\u957F\u81EA\u52A8\u6362\u4E0B\u4E00\u6BB5\u811A\u672C\n- BOT\uFF1A\u6280\u80FD\u89C4\u5219\u7684\u300C\u5BF9\u300D\u53EF\u4EE5\u6309\u586B\u7684 ID \u987A\u5E8F\u6253\uFF0C\u6253\u6B7B\u524D\u4E00\u4E2A\u518D\u6253\u4E0B\u4E00\u4E2A\n- BOT\uFF1A\u6218\u62A5\u91CC\u66B4\u51FB\u7684\u90A3\u4E00\u4E0B\u4F1A\u6807\u51FA\u300C\u66B4\u51FB\u300D\n- BOT\uFF1A\u4FEE\u590D\u300C\u5F3A\u5236\u4E22\u5F03\u300D\u6E05\u5355\u5BFC\u51FA\u540E\uFF0C\u6362\u4E2A\u53F7\u5BFC\u5165\u4F1A\u76D6\u6389\u300C\u81EA\u52A8\u4E22\u5F03\u300D\n- BOT\uFF1A\u5728\u300C\u4EBA\u7269\u300D\u9875\u4F7F\u7528\u9818\u609F\u4E39\u3001\u6607\u83EF\u4E39\u3001\u5BF5\u7269\u7D93\u9A57\u4E39\u65F6\u4F1A\u63D0\u793A\u5148\u5207\u5230\u300C\u5BA0\u7269\u300D\u9875\u9009\u597D\u6B66\u5C06\u518D\u7528\n- BOT\uFF1A\u4FEE\u590D\u5176\u5B83\u4E00\u4E9B\u5C0F\u95EE\u9898"
+        "notes": "- 游戏：技能详细介绍改成在技能上点右键才显示，鼠标移过去不会再弹出来挡住技能栏\n- 游戏：修复和 BOT 的号交易完，换另一个号再交易时不跳交易窗；对方正在战斗、对话中不能交易时会提示原因\n- 游戏：修复連擊的第二下有时被别人插队，现在两下会连着出手\n- 游戏：武将吃不了領悟丹时会说明原因（领悟丹已吃满 20 颗、200 级且昇華丹已吃满、上一颗还没生效）\n- BOT：「游戏功能」新增「每周活动」，可以看队里每个号本周哪些周活动打完了、哪些还没打完\n- BOT：「游戏功能」新增「自动练级」，每段设一个条件（全队角色、某个角色、全队出战武将或某个武将到几级）和一个脚本，到级了队长自动换下一段脚本\n- BOT：技能规则的「对」可以按填的 ID 顺序打，打死前一个再打下一个\n- BOT：战报里暴击的那一下会标出「暴击」\n- BOT：修复「强制丢弃」清单导出后，换个号导入会盖掉「自动丢弃」\n- BOT：在「人物」页使用領悟丹、昇華丹、寵物經驗丹时会提示先切到「宠物」页选好武将再用\n- BOT：修复其它一些小问题"
       },
       {
         "version": "1.9.35",
         "date": "2026/11/17",
-        "notes": "- \u6E38\u620F\uFF0813:30 \u7EF4\u62A4\u540E\uFF09\uFF1A\u65B0\u589E VIP \u7279\u6743\uFF0C\u4EBA\u4EBA\u90FD\u662F VIP1\uFF1A\u6253\u602A\u4F24\u5BB3 \u002B15%\u3001\u88AB\u602A\u6253\u7684\u4F24\u5BB3 -10%\uFF08\u8FD9\u4E24\u9879\u56FA\u5B9A\uFF0C\u4E0D\u968F VIP \u7B49\u7EA7\u53D8\u5316\uFF09\uFF0C\u81EA\u52A8\u8D29\u5356\u91D1\u5E01 \u002B15%\uFF1B\u4E16\u754CBOSS\u4E5F\u7B97\uFF0C\u7ADE\u6280\u573A\u548C PVP \u4E0D\u7B97\n- \u6E38\u620F\uFF0813:30 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4EBA\u7269\u540D\u5B57\u65C1\u8FB9\u663E\u793A VIP \u56FE\u6807\uFF0C\u9F20\u6807\u505C\u5728\u5DE6\u4E0A\u89D2\u7684 VIP \u5FBD\u7AE0\u4E0A\u53EF\u4EE5\u770B\u52A0\u6210\u8BF4\u660E\n- \u6E38\u620F\uFF0813:30 \u7EF4\u62A4\u540E\uFF09\uFF1A\u66F9\u64CD\u65C1\u8FB9\u65B0\u589E\u300C\u76E7\u690D\u300D\uFF0C\u53EF\u4EE5\u7ED9\u66F9\u64CD\u3001\u6F22\u672B\u4E09\u5091\u5145\u53EC\u5524\u6B21\u6570\uFF1B\u5F00\u542F\u540E\u6F22\u672B\u4E09\u5091\u5408\u4F53\u5148\u7528\u53EC\u5524\u6B21\u6570\uFF0C\u4E0D\u6D88\u8017\u8EAB\u4E0A\u7684\u7EB9\u7AE0\uFF08PVP \u4E0D\u9002\u7528\uFF09\n- \u6E38\u620F\uFF0813:30 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4F18\u5316\u4E8C\u55AC 14\uFF5E16 \u5C42\u5E26\u4E13\u6B66\u7684\u6B66\u5C06\uFF0C\u8840\u91CF\u3001\u653B\u51FB\u3001\u667A\u529B\u964D\u4F4E 15%\n- \u6E38\u620F\uFF0813:30 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4FEE\u590D\u5357\u883B\u5165\u4FB5\u5F00\u5C40\u5408\u4F53\u4E00\u56DE\u5408\u5C31\u628A\u654C\u4EBA\u6253\u5149\u65F6\uFF0C\u6218\u6597\u7B97\u8F93\u3001\u4EFB\u52A1\u4E0D\u63A8\u8FDB\uFF0C\u6709\u589E\u63F4\u7684\u6218\u6597\u4F1A\u5361\u4F4F\uFF1B\u5173\u95ED\u8FDE\u51FB\uFF08/combo off\uFF09\u540E\u5F00\u5C40\u5408\u4F53\u4E5F\u4E0D\u4F1A\u653E\n- \u6E38\u620F\uFF0813:30 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4FEE\u590D\u4E82\u64CA\u3001\u7729\u5149\u7B49\u6A2A\u6392\u4E09\u6BB5\u6280\u80FD\u6253\u5012\u76EE\u6807\u540E\uFF0C\u540E\u9762\u51E0\u6BB5\u663E\u793A MISS\n- \u6E38\u620F\uFF0813:30 \u7EF4\u62A4\u540E\uFF09\uFF1A\u8FDC\u7A0B\u51FA\u552E\u52A0\u4E86\u65B0\u7269\u54C1\u6216\u521A\u6253\u5F00\u65F6\uFF0C\u8EAB\u4E0A\u5DF2\u6709\u7684\u6E05\u5355\u7269\u54C1\u4F1A\u9A6C\u4E0A\u5356\u6389\n- \u6E38\u620F\uFF0813:30 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4FEE\u590D BOT \u8DD1\u811A\u672C\u65F6\uFF0C\u961F\u957F\u4E0D\u4F1A\u81EA\u52A8\u4E22\u635F\u574F\u7684\u7EB9\u7AE0\u3001\u5403\u798F\u795E\u3001\u6362\u7EB9\u7AE0\n- \u6E38\u620F\uFF0813:30 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4FEE\u590D\u5176\u5B83\u4E00\u4E9B\u95EE\u9898\n- BOT\uFF1A\u8DD1\u811A\u672C\u65F6\uFF0C\u961F\u957F\u4E5F\u4F1A\u81EA\u52A8\u8865\u5F00\u53EC\u5524\u7EB9\u7AE0\u888B\n- BOT\uFF1A\u81EA\u52A8\u5B58\u94F6\u884C\u53EF\u4EE5\u9009\u94B1\u5E84\u7B2C 3\uFF5E10 \u9875\uFF0C\u524D\u9762\u7684\u9875\u6EE1\u4E86\u4F1A\u63A5\u7740\u5B58\u4E0B\u4E00\u9875\n- BOT\uFF1A\u4FEE\u590D\u5176\u5B83\u4E00\u4E9B\u5C0F\u95EE\u9898"
+        "notes": "- 游戏（13:30 维护后）：新增 VIP 特权，人人都是 VIP1：打怪伤害 +15%、被怪打的伤害 -10%（这两项固定，不随 VIP 等级变化），自动贩卖金币 +15%；世界BOSS也算，竞技场和 PVP 不算\n- 游戏（13:30 维护后）：人物名字旁边显示 VIP 图标，鼠标停在左上角的 VIP 徽章上可以看加成说明\n- 游戏（13:30 维护后）：曹操旁边新增「盧植」，可以给曹操、漢末三傑充召唤次数；开启后漢末三傑合体先用召唤次数，不消耗身上的纹章（PVP 不适用）\n- 游戏（13:30 维护后）：优化二喬 14～16 层带专武的武将，血量、攻击、智力降低 15%\n- 游戏（13:30 维护后）：修复南蠻入侵开局合体一回合就把敌人打光时，战斗算输、任务不推进，有增援的战斗会卡住；关闭连击（/combo off）后开局合体也不会放\n- 游戏（13:30 维护后）：修复亂擊、眩光等横排三段技能打倒目标后，后面几段显示 MISS\n- 游戏（13:30 维护后）：远程出售加了新物品或刚打开时，身上已有的清单物品会马上卖掉\n- 游戏（13:30 维护后）：修复 BOT 跑脚本时，队长不会自动丢损坏的纹章、吃福神、换纹章\n- 游戏（13:30 维护后）：修复其它一些问题\n- BOT：跑脚本时，队长也会自动补开召唤纹章袋\n- BOT：自动存银行可以选钱庄第 3～10 页，前面的页满了会接着存下一页\n- BOT：修复其它一些小问题"
       },
       {
         "version": "1.9.34",
         "date": "2026/11/2",
-        "notes": "- BOT\uFF1A\u6280\u80FD\u89C4\u5219\u7684\u300C\u5BF9\u300D\u53EF\u4EE5\u76F4\u63A5\u9009\u67D0\u4E2A\u6B66\u5C06\u6216\u89D2\u8272\uFF08\u6362\u4E86\u7AD9\u4F4D\u4E5F\u8BA4\u5F97\uFF09\uFF0C\u683C\u5B50\u53EF\u4EE5\u70B9\u597D\u51E0\u683C\uFF0C\u8FD8\u80FD\u52FE\u300C\u5DF2\u7ECF\u6709\u4E86\u5C31\u8DF3\u8FC7\u300D\uFF0C\u4E0D\u4F1A\u4E00\u76F4\u91CD\u590D\u653E\n- BOT\uFF1A\u89C4\u5219\u6761\u4EF6\u91CC\u9009\u6280\u80FD\u6539\u6210\u4E00\u4E2A\u4E0B\u62C9\uFF0C\u6253\u5F00\u5C31\u80FD\u641C\u540D\u5B57\u6216 ID\u3001\u76F4\u63A5\u52FE\u9009\n- BOT\uFF1A\u4FEE\u590D\u6280\u80FD\u89C4\u5219\u6539\u4E86\u4EE5\u540E\uFF0C\u91CD\u5F00 BOT \u53EA\u5269\u7B2C\u4E00\u6B21\u7684\u6539\u52A8\n- BOT\uFF1A\u4FEE\u590D\u5173\u7740\u4EA4\u6613\u7A97\u65F6\uFF0C\u522B\u4EBA\u53D1\u8D77\u7684\u4EA4\u6613\u4E0D\u4F1A\u5F39\u51FA\u6765\n- BOT\uFF1A\u4FEE\u590D\u8F6C\u8F6C\u4E50\u6BCF 30 \u79D2\u624D\u80FD\u62BD\u4E00\u6B21\n- BOT\uFF1A\u6218\u62A5\u91CC\u7684\u3010HPSP\u7ED3\u7B97\u3011\u4F1A\u5199\u51FA\u662F\u4EC0\u4E48\u9020\u6210\u7684\uFF0C\u4F8B\u5982\u3010\u98A8\u706B\u6FFA\u5C04\u3011\u3010\u4E2D\u6BD2\u3011\u3010\u53CD\u5C04\u3011\n- BOT\uFF1A\u4FEE\u590D\u5176\u5B83\u4E00\u4E9B\u754C\u9762\u5C0F\u95EE\u9898\n- \u6E38\u620F\uFF0811:00 \u7EF4\u62A4\u540E\uFF09\uFF1A\u842C\u8056\u7BC0\u8FF7\u5BAE\u91CC\u65B0\u589E\u96F2\u904A\u9053\u58EB\uFF0C\u53EF\u4EE5\u76F4\u63A5\u56DE\u6E24\u6D77\u5EE2\u589F\uFF1B\u5728\u58B3\u5834\u548C\u8FF7\u5BAE\u7528 /home \u4E5F\u4F1A\u56DE\u6E24\u6D77\n- \u6E38\u620F\uFF0811:00 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4FEE\u590D\u5237\u4F86\u8972\u7B49\u6D3B\u52A8\u6253\u5B8C\u4E0D\u4F1A\u81EA\u52A8\u51FA\u552E\u3001\u4E0D\u4F1A\u81EA\u52A8\u6253\u5305\u7EB9\u7AE0\n- \u6E38\u620F\uFF0811:00 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4FEE\u590D\u5173\u4E86\u500D\u654F\u8FD8\u662F\u4F1A\u500D\u654F\n- \u6E38\u620F\uFF0811:00 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4FEE\u590D\u6253\u4E16\u754CBOSS\u589E\u9577\u5929\u738B\u65F6\uFF0C\u5E26\u5C6C\u6027\u5438\u6536\uFF08\u98A8\uFF09\u7684\u6B66\u5C06\u4F24\u5BB3\u53EA\u5269 1/5\n- \u6E38\u620F\uFF0811:00 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4FEE\u590D\u89D2\u8272\u65F6\u88C5\u7A7F\u5230\u6B66\u5C06\u8EAB\u4E0A\u540E\u770B\u4E0D\u5230\u3001\u8131\u4E0D\u4E0B\uFF0C\u767B\u5F55\u65F6\u4F1A\u81EA\u52A8\u9000\u56DE\n- \u6E38\u620F\uFF0811:00 \u7EF4\u62A4\u540E\uFF09\uFF1A\u4FEE\u590D\u7ED9\u522B\u7684\u6B66\u5C06\u6362\u8F6C\u751F\u5F62\u6001\u6216\u76AE\u80A4\u540E\uFF0C\u51FA\u6218\u7684\u6B66\u5C06\u88AB\u53D6\u6D88\n- \u6E38\u620F\uFF0811:00 \u7EF4\u62A4\u540E\uFF09\uFF1A\u5357\u74DC\u5091\u514B\u5957\u88C5\u4E5F\u53EF\u4EE5\u5728\u519B\u5E08\u300C\u6642\u88DD\u63DB\u788E\u7247\u300D\u6362\u6210\u65F6\u88C5\u788E\u7247\u4E86"
+        "notes": "- BOT：技能规则的「对」可以直接选某个武将或角色（换了站位也认得），格子可以点好几格，还能勾「已经有了就跳过」，不会一直重复放\n- BOT：规则条件里选技能改成一个下拉，打开就能搜名字或 ID、直接勾选\n- BOT：修复技能规则改了以后，重开 BOT 只剩第一次的改动\n- BOT：修复关着交易窗时，别人发起的交易不会弹出来\n- BOT：修复转转乐每 30 秒才能抽一次\n- BOT：战报里的【HPSP结算】会写出是什么造成的，例如【風火濺射】【中毒】【反射】\n- BOT：修复其它一些界面小问题\n- 游戏（11:00 维护后）：萬聖節迷宮里新增雲遊道士，可以直接回渤海廢墟；在墳場和迷宮用 /home 也会回渤海\n- 游戏（11:00 维护后）：修复刷來襲等活动打完不会自动出售、不会自动打包纹章\n- 游戏（11:00 维护后）：修复关了倍敏还是会倍敏\n- 游戏（11:00 维护后）：修复打世界BOSS增長天王时，带屬性吸收（風）的武将伤害只剩 1/5\n- 游戏（11:00 维护后）：修复角色时装穿到武将身上后看不到、脱不下，登录时会自动退回\n- 游戏（11:00 维护后）：修复给别的武将换转生形态或皮肤后，出战的武将被取消\n- 游戏（11:00 维护后）：南瓜傑克套装也可以在军师「時裝換碎片」换成时装碎片了"
       },
       {
         "version": "1.9.33",
         "date": "2026/10/31",
-        "notes": "- BOT\uFF1A\u300C\u5168\u961F\u300D\u7A97\u53E3\u7684\u5168\u5F00 / \u5168\u5173\u6309\u94AE\u6539\u6210\u8868\u683C\u7B2C\u4E00\u884C\u300C\u5168\u961F\u300D\uFF1A\u52FE\u4E0A = \u5168\u961F\u5F00\uFF0C\u53D6\u6D88 = \u5168\u961F\u5173\uFF0C\u534A\u52FE = \u6709\u7684\u53F7\u5F00\u3001\u6709\u7684\u53F7\u5173\n- BOT\uFF1A\u300C\u5168\u961F\u300D\u7A97\u53E3\u5F00\u5173\u591A\u4E86\u53EF\u4EE5\u5DE6\u53F3\u62D6\u52A8\u6216\u7528\u6EDA\u8F6E\u6A2A\u7740\u770B\uFF0C\u53F7\u548C\u89D2\u8272\u540D\u56FA\u5B9A\u5728\u5DE6\u8FB9\uFF1B\u64CD\u4F5C\u63D0\u793A 2 \u79D2\u5C31\u6D88\u5931\n- BOT\uFF1A\u4FEE\u590D\u7EB9\u7AE0\u300C\u81EA\u52A8\u6253\u5305\u300D\u548C\u300C\u7F3A\u7AE0\u8865\u8D27\u300D\u80FD\u540C\u65F6\u5F00\u7740\uFF08\u8865\u51FA\u6765\u7684\u7AE0\u4F1A\u9A6C\u4E0A\u88AB\u6253\u56DE\u53BB\uFF09\uFF0C\u73B0\u5728\u5F00\u4E00\u4E2A\u5C31\u5173\u53E6\u4E00\u4E2A\uFF1B\u6539\u53EC\u5524\u7EB9\u7AE0\u6253\u5305\u4E0D\u518D\u8FDE\u5E26\u8DF3\u51FA\u798F\u795E\u7EB9\u7AE0\u7684\u63D0\u793A\n- BOT\uFF1A\u961F\u5458\u4E0D\u518D\u88AB\u5F3A\u5236\u5173\u9047\u654C\uFF0C\u6BCF\u4E2A\u53F7\u7167\u81EA\u5DF1\u7684\u300C\u81EA\u52A8\u9047\u654C\u300D\uFF1B\u7EC4\u961F\u6302\u673A\u60F3\u8BA9\u961F\u5458\u4E0D\u81EA\u5DF1\u6253\u602A\uFF0C\u5728\u300C\u5168\u961F\u300D\u91CC\u70B9\u300C\u53EA\u8BA9\u961F\u957F\u9047\u654C\u300D\u3002\u5168\u5C40\u8BBE\u7F6E\u7684\u300C\u961F\u5458\u4E0D\u9047\u654C\u00B7\u961F\u957F\u81EA\u52A8\u8865\u961F\u300D\u6539\u540D\u300C\u961F\u957F\u81EA\u52A8\u8865\u961F\u300D\n- BOT\uFF1A\u842C\u8056\u7BC0\u6D3B\u52D5\u7684\u65B0\u5BF9\u767D\u3001\u9B3C\u738B\u6280\u80FD\u5728 BOT \u91CC\u6B63\u5E38\u663E\u793A\n- \u6E38\u620F\uFF1A\u842C\u8056\u7BC0\u6D3B\u52D5\uFF0810/31 13:00 ~ 11/7 13:00\uFF09\uFF1A\u5180\u5DDE\u6E24\u6D77\u5EE2\u589F\u627E\u96F2\u904A\u9053\u58EB\uFF0C\u53EF\u4EE5\u7EC4\u961F\u3001\u5168\u961F 150 \u7EA7\u4EE5\u4E0A\uFF1B\u5168\u961F\u53D8\u8EAB\u6210\u5B88\u536B\u4E00\u6837\u7684\u5996\u602A\u624D\u80FD\u8FC7\u5173\uFF0C\u6700\u540E\u6253\u842C\u8056\u9B3C\u738B\uFF0C\u9B3C\u738B\u5206\u4E94\u8F6E\u3001\u4E00\u8F6E\u6BD4\u4E00\u8F6E\u5F3A\n- \u6E38\u620F\uFF1A\u6BCF\u6253\u8D62\u4E00\u8F6E\u62FF\u4E00\u4EF6\u9020\u578B\u5357\u74DC\u5091\u514B\uFF08\u4F9D\u5E8F\u662F\u978B\u5B50\u3001\u8B77\u7532\u3001\u6CD5\u6756\u3001\u9583\u5149\u76AE\u8863\u3001\u9762\u5177\uFF09\u548C\u6417\u86CB\u7CD6\u679C\u76D2 \u00D710\uFF0C\u4E94\u8F6E\u96C6\u9F50\u4E00\u6574\u5957\uFF1B\u6253\u7B2C\u51E0\u8F6E\u770B\u961F\u957F\u7684\u8FDB\u5EA6\uFF0C\u8981\u9886\u5956\u7684\u4EBA\u5F53\u961F\u957F\uFF0C\u62FF\u8FC7\u7684\u4EBA\u53EF\u4EE5\u5E2E\u6253\n- \u6E38\u620F\uFF1A\u7B2C 5 \u8F6E\u9B3C\u738B\u5F00\u573A\u4F1A\u653E\u300C\u842C\u8056\u9084\u9B42\u796D\u300D\uFF1A\u9B3C\u738B\u5168\u961F\u8F93\u51FA \u002B30%\uFF0C\u53EF\u4EE5\u89E3\u9664\n- \u6E38\u620F\uFF1A\u6D3B\u52A8\u671F\u95F4\u58B3\u5834\u7684\u8543\u8304\u7CBE\u3001\u4FBF\u4FBF\u602A\u3001\u5357\u74DC\u5996\u4F1A\u6389\u81EA\u5DF1\u7684\u53D8\u8EAB\u5A03\u5A03\uFF0C\u5546\u57CE\u4E5F\u6709\u5356\n- \u6E38\u620F\uFF1A\u6E24\u6D77\u5EE2\u589F\u65B0\u589E\u842C\u8056\u767E\u9B3C\u4F86\u8972\uFF1A1 \u8F6C 150 \u7EA7\u4EE5\u4E0A\uFF082 \u8F6C\u4E0D\u9650\u7B49\u7EA7\uFF09\uFF0C\u53EF\u4EE5\u7EC4\u961F\u3001\u4E0D\u9650\u6B21\u6570\u3001\u8F93\u4E86\u4E0D\u6389\u7ECF\u9A8C\uFF0C\u6253\u8D62\u6BCF\u4EBA\u4E00\u4E2A\u4F86\u8972\u5BF6\u76D2\n- \u6E38\u620F\uFF1A10/31 ~ 11/3 \u6218\u573A\u548C\u4E3B\u753B\u9762\u6362\u4E0A\u4E07\u5723\u88C5\u9970\n- \u6E38\u620F\uFF1A\u8F6C\u8F6C\u4E50\u9876\u90E8\u52A0\u300C\u666E\u901A / \u9AD8\u7EA7\u300D\u4E24\u4E2A\u6807\u7B7E\uFF0C\u5404\u7528\u5404\u7684\u5E01\uFF0C\u4F1A\u8BB0\u4F4F\u4E0A\u6B21\u9009\u7684"
+        "notes": "- BOT：「全队」窗口的全开 / 全关按钮改成表格第一行「全队」：勾上 = 全队开，取消 = 全队关，半勾 = 有的号开、有的号关\n- BOT：「全队」窗口开关多了可以左右拖动或用滚轮横着看，号和角色名固定在左边；操作提示 2 秒就消失\n- BOT：修复纹章「自动打包」和「缺章补货」能同时开着（补出来的章会马上被打回去），现在开一个就关另一个；改召唤纹章打包不再连带跳出福神纹章的提示\n- BOT：队员不再被强制关遇敌，每个号照自己的「自动遇敌」；组队挂机想让队员不自己打怪，在「全队」里点「只让队长遇敌」。全局设置的「队员不遇敌·队长自动补队」改名「队长自动补队」\n- BOT：萬聖節活動的新对白、鬼王技能在 BOT 里正常显示\n- 游戏：萬聖節活動（10/31 13:00 ~ 11/7 13:00）：冀州渤海廢墟找雲遊道士，可以组队、全队 150 级以上；全队变身成守卫一样的妖怪才能过关，最后打萬聖鬼王，鬼王分五轮、一轮比一轮强\n- 游戏：每打赢一轮拿一件造型南瓜傑克（依序是鞋子、護甲、法杖、閃光皮衣、面具）和搗蛋糖果盒 ×10，五轮集齐一整套；打第几轮看队长的进度，要领奖的人当队长，拿过的人可以帮打\n- 游戏：第 5 轮鬼王开场会放「萬聖還魂祭」：鬼王全队输出 +30%，可以解除\n- 游戏：活动期间墳場的蕃茄精、便便怪、南瓜妖会掉自己的变身娃娃，商城也有卖\n- 游戏：渤海廢墟新增萬聖百鬼來襲：1 转 150 级以上（2 转不限等级），可以组队、不限次数、输了不掉经验，打赢每人一个來襲寶盒\n- 游戏：10/31 ~ 11/3 战场和主画面换上万圣装饰\n- 游戏：转转乐顶部加「普通 / 高级」两个标签，各用各的币，会记住上次选的"
       },
       {
         "version": "1.9.32",
         "date": "2026/10/29",
-        "notes": "- BOT\uFF1A\u5DE5\u5177\u680F\u300C\u8FDB\u9636\u300D\u6539\u6210\u300C\u5168\u961F\u300D\uFF1A\u4E00\u4E2A\u7A97\u53E3\u770B\u5168\u961F\u6BCF\u4E2A\u53F7\u7684\u8463\u5353 / \u64C2\u53F0\u8FDB\u9636\u3001\u8FDE\u51FB\u3001\u500D\u654F\u30014\u5BA0\u3001\u9A91\u9A6C\u3001\u9047\u654C\u3001\u7EB9\u7AE0\u3001\u91CD\u8FDE\uFF0C\u53EF\u4EE5\u5355\u4E2A\u53F7\u6539\uFF0C\u4E5F\u53EF\u4EE5\u5168\u961F\u4E00\u8D77\u5F00\u5173\n- BOT\uFF1A\u6307\u4EE4\u8BBE\u7F6E\u65B0\u589E\u300C\u6218\u6597\u9009\u9879\u300D\uFF1A\u8FDE\u51FB\u3001\u500D\u654F\u5F00\u5173\uFF08\u5173\u6389\u540E\u6302\u673A\u5408\u51FB\u66F4\u7A33\uFF09\uFF0C\u72B6\u6001\u8DDF\u6E38\u620F\u91CC\u540C\u6B65\n- BOT\uFF1A\u4FEE\u590D\u94B1\u5E84\u7B2C 3 \u9875\u4EE5\u540E\u70B9\u4E86\u6362\u4E0D\u8FC7\u53BB\u3001\u753B\u9762\u95EA\u4E00\u4E0B\n- \u6E38\u620F\uFF1A\u65B0\u589E\u500D\u654F\u5F00\u5173\uFF0C\u8F93\u5165 /agirate off \u5173\u6389\u3001/agirate on \u6253\u5F00\uFF08\u8DDF /combo \u8FDE\u51FB\u5F00\u5173\u4E00\u6837\uFF0C\u6302\u673A\u4E5F\u7167\u8FD9\u4E2A\u6253\uFF09\n- \u6E38\u620F\uFF1A\u4FEE\u590D\u6A5F\u95DC\u76D2\u6676\u77F3\u3001\u795E\u85E5\u6253\u5B8C\u4E00\u573A\u4E0D\u6263\u6B21\u6570\uFF0C\u73B0\u5728\u6BCF\u573A\u6218\u6597\u6263\u4E00\u6B21\n- \u6E38\u620F\uFF1A\u4FEE\u590D\u56DE\u5408\u4E2D\u9014\u6362\u4E0A\u6765\u7684\u6B66\u5C06\uFF0C\u300C\u5728\u573A\u65F6\u300D\u7C7B\u4E13\u6B66\u8981\u5230\u4E0B\u4E00\u56DE\u5408\u624D\u751F\u6548\n- \u6E38\u620F\uFF1A\u5468\u516D PVP \u55AE\u4EBA\u4E82\u9B25\u80DC\u573A\u9886\u5148\u5F88\u591A\u65F6\u4E5F\u80FD\u5F88\u5FEB\u914D\u5230\u5BF9\u624B\uFF0C\u4E0D\u518D\u4E00\u7B49\u4E8C\u5341\u5206\u949F\n- \u6E38\u620F\uFF1A\u5468\u516D PVP \u55AE\u4EBA\u4E82\u9B25\u4E0D\u518D\u6D88\u8017\u7CE7\u8349\uFF1B\u4FEE\u590D\u7CE7\u8349\u4E0D\u591F\u65F6\u8FDE\u51FB\u3001\u6B66\u5C06\u591A\u6253\u8FD8\u4F1A\u653E\u51FA\u539F\u6280\u80FD\n- \u6E38\u620F\uFF1A\u4FEE\u590D\u6362\u4E86\u8F6C\u8EAB\u5F62\u8C61\u3001\u5750\u9A91\u76AE\u80A4\u7684\u6B66\u5C06\uFF0C\u6269\u5145\u5C5E\u6027\u9762\u677F\u4E00\u7247\u7A7A\u767D\n- \u6E38\u620F\uFF1A\u9970\u54C1\u53EF\u4EE5\u6DEC\u70BC\u4E86\uFF1B\u6DEC\u70BC\u3001\u89E3\u9501\u3001\u9501\u5B54\u5728\u6218\u6597\u6216\u5BF9\u8BDD\u4E2D\u70B9\u4E0D\u4E86\u65F6\uFF0C\u63D0\u793A\u771F\u6B63\u7684\u539F\u56E0\uFF0C\u4E0D\u518D\u663E\u793A\u8D44\u6E90\u4E0D\u8DB3"
+        "notes": "- BOT：工具栏「进阶」改成「全队」：一个窗口看全队每个号的董卓 / 擂台进阶、连击、倍敏、4宠、骑马、遇敌、纹章、重连，可以单个号改，也可以全队一起开关\n- BOT：指令设置新增「战斗选项」：连击、倍敏开关（关掉后挂机合击更稳），状态跟游戏里同步\n- BOT：修复钱庄第 3 页以后点了换不过去、画面闪一下\n- 游戏：新增倍敏开关，输入 /agirate off 关掉、/agirate on 打开（跟 /combo 连击开关一样，挂机也照这个打）\n- 游戏：修复機關盒晶石、神藥打完一场不扣次数，现在每场战斗扣一次\n- 游戏：修复回合中途换上来的武将，「在场时」类专武要到下一回合才生效\n- 游戏：周六 PVP 單人亂鬥胜场领先很多时也能很快配到对手，不再一等二十分钟\n- 游戏：周六 PVP 單人亂鬥不再消耗糧草；修复糧草不够时连击、武将多打还会放出原技能\n- 游戏：修复换了转身形象、坐骑皮肤的武将，扩充属性面板一片空白\n- 游戏：饰品可以淬炼了；淬炼、解锁、锁孔在战斗或对话中点不了时，提示真正的原因，不再显示资源不足"
       },
       {
         "version": "1.9.31",
         "date": "2026/10/29",
-        "notes": "- BOT\uFF1A\u4FEE\u590D\u5728\u300C\u811A\u672C\u914D\u7F6E\u300D\u91CC\u6539\u8FC7\u7684\u64C2\u53F0\u3001\u6B66\u6597\u5927\u4F1A\u7B49\u811A\u672C\uFF0C\u5FEB\u6377\u811A\u672C\u63D0\u793A\u300C\u672A\u627E\u5230\u300D\u3001\u8DD1\u5B8C\u4E00\u8F6E\u4E0D\u518D\u63A5\u7740\u6253"
+        "notes": "- BOT：修复在「脚本配置」里改过的擂台、武斗大会等脚本，快捷脚本提示「未找到」、跑完一轮不再接着打"
       },
       {
         "version": "1.9.30",
         "date": "2026/10/27",
-        "notes": "- BOT\uFF1A\u4EA4\u6613\u6539\u6210\u4E00\u4E2A\u7A97\u53E3\uFF1A\u672C BOT \u7684\u53F7\u4E4B\u95F4\u4EA4\u6613\uFF0C\u4E24\u8FB9\u52FE\u597D\u70B9\u300C\u5F00\u59CB\u4EA4\u6613\u300D\u5C31\u81EA\u52A8\u653E\u5165\u3001\u786E\u8BA4\uFF0C\u4E0D\u518D\u5F39\u4E24\u4E2A\u7A97\uFF1B\u4EA4\u5B8C\u4E0D\u5173\u7A97\uFF0C\u53EF\u4EE5\u63A5\u7740\u4EA4\n- BOT\uFF1A\u4EA4\u6613\u53EF\u4EE5\u4E00\u6B21\u52FE\u597D\u51E0\u53EA\u6B66\u5C06\u3001\u8D85\u8FC7 25 \u4EF6\u7269\u54C1\uFF0C\u81EA\u52A8\u5206\u51E0\u7B14\u8FDE\u7740\u4EA4\uFF1B\u4E5F\u53EF\u4EE5\u300C\u5168\u961F\u4EA4\u7ED9\u4E00\u4E2A\u53F7\u300D\u6216\u300C\u4E00\u4E2A\u53F7\u7684\u6B66\u5C06\u5206\u7ED9\u5168\u961F\u300D\n- BOT\uFF1A\u4FEE\u590D\u4EA4\u6613\u6B66\u5C06\u65F6\u5BF9\u65B9\u6CA1\u653E\u6B66\u5C06\uFF0C\u663E\u793A\u4E00\u6392 NaN\n- BOT\uFF1A\u6218\u6597\u914D\u7F6E\u65B0\u589E\u300C\u5168\u961F4\u5BA0\u300D\u300C\u5168\u961F\u51734\u5BA0\u300D\uFF0C\u5F00 4 \u5BA0\u65F6\u51FA\u6218\u6B66\u5C06\u81EA\u52A8\u4F11\u606F\n- BOT\uFF1A\u98DE\u56FE\u6CA1\u98DE\u5230\u76EE\u6807\u56FE\u4F1A\u63D0\u793A\u505C\u5728\u54EA\u91CC\uFF0C\u4E0D\u518D\u663E\u793A\u300C\u5DF2\u5230\u8FBE\u300D\n- BOT\uFF1A\u811A\u672C\u91CC\u7684\u98DE\u56FE\u6B65\u9AA4\u663E\u793A\u5730\u56FE\u540D\u79F0"
+        "notes": "- BOT：交易改成一个窗口：本 BOT 的号之间交易，两边勾好点「开始交易」就自动放入、确认，不再弹两个窗；交完不关窗，可以接着交\n- BOT：交易可以一次勾好几只武将、超过 25 件物品，自动分几笔连着交；也可以「全队交给一个号」或「一个号的武将分给全队」\n- BOT：修复交易武将时对方没放武将，显示一排 NaN\n- BOT：战斗配置新增「全队4宠」「全队关4宠」，开 4 宠时出战武将自动休息\n- BOT：飞图没飞到目标图会提示停在哪里，不再显示「已到达」\n- BOT：脚本里的飞图步骤显示地图名称"
       }
     ]
   }
