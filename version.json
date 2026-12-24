@@ -1,5 +1,5 @@
 {
-  "Version": "20261224171444",
+  "Version": "20261224205713",
   "Files": [
     {
       "path": "BotData.zip",
@@ -59,7 +59,11 @@
       "path": "jma_mounts.zip",
       "hash": "7dfff31bc8bfd505b7f232fac7b0342b",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/jma_mounts.zip",
-      "flat": false
+      "flat": false,
+      "installedSha256": {
+        "jma/001_122.jma": "9fe7aaa66de3baa22a16ac3edb6e25ad16c93edde1fc9a68d0356efe573fac97",
+        "jma/001_122.Jxa": "7d21942507c36cbd1c88891faad96b240ed6509e8f3cb320050d38dfbe976054"
+      }
     },
     {
       "path": "jma_shoes_f.zip",
@@ -95,7 +99,10 @@
       "path": "pic.zip",
       "hash": "875228270d28749dfdcc7af43f2f86af",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/pic.zip",
-      "flat": false
+      "flat": false,
+      "installedSha256": {
+        "pic/item3.BMg": "7cc4199cfc3d6796b91c713aacbd4902dd9c35314fd08c484db544c21a0be7e3"
+      }
     },
     {
       "path": "SERVER.zip",
@@ -111,9 +118,12 @@
     },
     {
       "path": "SkillVisualDLL.zip",
-      "hash": "5098f9384cbf1a077b876090c46c1d95",
+      "hash": "fd4d62ec7ccb81aaa6b002770f396655",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SkillVisualDLL.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "SkillVisual.dll": "0b9083b8e6b3ec69c8a11ccc77c12defb0df9afa0604a8f7bb47836f5921f306"
+      }
     },
     {
       "path": "SV_Achievements.zip",
@@ -137,7 +147,10 @@
       "path": "SV_AppearanceCollection.zip",
       "hash": "e444b63220630300d6bb1fe11eff091c",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_AppearanceCollection.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/hud/AppearanceCollection.bmg": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+      }
     },
     {
       "path": "SV_AttrPanel.zip",
@@ -215,79 +228,118 @@
       "path": "SV_Characters.zip",
       "hash": "60d33f7a52ea03e4f00a4521cf265f80",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_Characters.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.svp": "484fb0635ed860e7466e75e3051181cd4b560aa0e6c3274b57881479aab44871"
+      }
     },
     {
       "path": "SV_CharactersFX01.zip",
       "hash": "fea039debe01a4ad5aa06943ac8dddc3",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX01.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.01.svp": "842fe8df2b28aa2f3ebc497bc4593fa1ad7f5793f48126c4793aceec9ee06d21"
+      }
     },
     {
       "path": "SV_CharactersFX02.zip",
       "hash": "e02b3601b2151983daae251e84035536",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX02.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.02.svp": "ba3bef222502cc08a33b8037bf8eb6dcce4660eed597d8df31e036b5945355ab"
+      }
     },
     {
       "path": "SV_CharactersFX03.zip",
       "hash": "03fb83b825f83f7e7615aaa8c0673700",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX03.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.03.svp": "e3fc696ddac5c44bf99fae40bc20e798be6856f1ac469f4cc32a2568d5e53e43"
+      }
     },
     {
       "path": "SV_CharactersFX04.zip",
       "hash": "e6e9296993b1bdf5b282a78287060596",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX04.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.04.svp": "bf7f4abad50a82764bd6cfa1784ad47d204250b6f549289d7327c71ff93a95ec"
+      }
     },
     {
       "path": "SV_CharactersFX05.zip",
       "hash": "987902537a6b9fb011c6a3a4f1b54a29",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX05.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.05.svp": "583128e5d1fc27d9f6beef1b7ce72c9d62f51443b90ed763cea0e0700f530b7f"
+      }
     },
     {
       "path": "SV_CharactersFX06.zip",
       "hash": "0b3f7b09fb20fe4839eb461fbbbc8626",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX06.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.06.svp": "02d645b7bac1213dfa7d31cdbd4ce9a21ccf539c1a2ecb860b44cd608ac5b59b"
+      }
     },
     {
       "path": "SV_CharactersFX07.zip",
       "hash": "dfc801ae7758446406a6325fb5dc0b8c",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX07.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.07.svp": "3037d999e89462ce6a9f092ea91a50aeed091b2385cbcdeb11bb4552d5101507"
+      }
     },
     {
       "path": "SV_CharactersFX08.zip",
       "hash": "4c4c5e623386c562a950766991d52359",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX08.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.08.svp": "97732e8316c789d06039a88683d4a929f0790f6796ec97ff32ea501e290645fa"
+      }
     },
     {
       "path": "SV_CharactersFX09.zip",
       "hash": "0511120f06a40bf189a8d869563eaaa1",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX09.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.09.svp": "145f4cb7b27a21b1109562afc1159138dc52c2ccce9970afaa4d8e5fbb99bce1"
+      }
     },
     {
       "path": "SV_CharactersFX10.zip",
       "hash": "f1dd7ef7568f883437a9ea70295674ff",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX10.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.10.svp": "b8f86f395c1f1975d3250968dd14e509d778b274b1753a4e7efffed3c47d98db"
+      }
     },
     {
       "path": "SV_CharactersFX11.zip",
       "hash": "5670a3aaccc1ebe60135c8549b3f49f2",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX11.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.11.svp": "ce92514d9f403e9765407bafd3038f0092641313c2473cd07b1c11d9eb99948b"
+      }
     },
     {
       "path": "SV_CharactersFX12.zip",
       "hash": "adc09e091c270ddd6f6953e453639958",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SV_CharactersFX12.zip",
-      "flat": true
+      "flat": true,
+      "installedSha256": {
+        "custom/characters/Characters.12.svp": "37d02831c335f9809eabb24993118f7773a39c8e50b83c29fc472c420db58499"
+      }
     },
     {
       "path": "SV_ChildScenes.zip",
