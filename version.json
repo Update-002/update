@@ -1,5 +1,5 @@
 {
-  "Version": "20261229121400",
+  "Version": "20261229140245",
   "Files": [
     {
       "path": "BotData.zip",
@@ -118,11 +118,11 @@
     },
     {
       "path": "SkillVisualDLL.zip",
-      "hash": "e077080b4a687b19d5453cbfd31f7cc8",
+      "hash": "09a29737130ffbd53a3db9ca507b74b8",
       "url": "https://pub-3358768194364fd69d9dfce5a0ed1c14.r2.dev/SkillVisualDLL.zip",
       "flat": true,
       "installedSha256": {
-        "SkillVisual.dll": "b463990223e2fa7cb444cebcba9be64f1ef270d8e7bde6fa70f33d69e78ad702"
+        "SkillVisual.dll": "c93e0d1b2e650de9348c0bc2146b9cc99ea1439739bbd439d8d29c2cdca8e681"
       }
     },
     {
